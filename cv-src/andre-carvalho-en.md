@@ -154,7 +154,14 @@ Stack: TypeScript · Python · Vercel AI SDK · LangGraph · LangSmith · LangCh
 
 ## Featured Projects (Reference)
 
-Four reference implementations — each built with production-grade market tools and protected by CI quality gates.
+Five reference implementations — each built with production-grade market tools and protected by CI quality gates.
+
+::: {.role}
+::: {.rolehead}
+[**Invoice OCR Service** · Python/gRPC]{.role-title}
+[github.com/and2carvalho/invoice-ocr](https://github.com/and2carvalho/invoice-ocr)
+:::
+Hybrid pipeline QR Code → Tesseract → PaddleOCR → Vision LLM for Brazilian tax receipts (NF-e/NFC-e). Accuracy 28% → 75% on 1,138 real images, with reproducible benchmark and open source code. Deployed on Docker + Kubernetes with vLLM/Ollama.
 
 ::: {.role}
 ::: {.rolehead}

@@ -124,7 +124,7 @@ const enData: PortfolioData = {
       role: "Full-Stack Engineer",
       company: "Beezoo Labs — Multi-tenant loyalty and digital-commerce SaaS for malls and retail",
       highlights: [
-        "Solo-built an OCR service for Brazilian tax receipts (NF-e/NFC-e) in Python/gRPC, chaining QR → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); raised accuracy from 28% to 75% on 1,138 real images; deployed on Docker + Kubernetes with vLLM/Ollama for local inference.",
+        "Solo-built an OCR service for Brazilian tax receipts (NF-e/NFC-e) in Python/gRPC, chaining QR → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); raised accuracy from 28% to 75% on 1,138 real images; deployed on Docker + Kubernetes with vLLM/Ollama for local inference. Open source: github.com/and2carvalho/invoice-ocr.",
         "Implemented hybrid RAG with LlamaIndex + pgvector for product catalog enrichment from invoices; continuous evaluation with RAGAS + Langfuse.",
         "Designed multi-tenant authorization system with Cedar/OpenFGA for granular access control to storefronts, campaigns, and seller data; versioned, auditable policies.",
         "Configured LLM observability with OpenTelemetry → Langfuse: traces of calls, costs, latency, response quality; alerts on RAG metric degradation.",

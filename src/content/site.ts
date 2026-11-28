@@ -117,7 +117,7 @@ export const experiences: Experience[] = [
     role: "Full-Stack Engineer · AI Systems",
     company: "Beezoo Labs — Plataforma SaaS multi-tenant de fidelidade e comércio digital para shoppings e varejo",
     highlights: [
-      "Construí serviço de OCR para NF-e/NFC-e em Python/gRPC usando cascata de modelos: QR code → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); elevei acurácia de 28% para 75% em 1.138 imagens reais; deploy em Docker + Kubernetes com vLLM/Ollama para inferência local.",
+      "Construí serviço de OCR para NF-e/NFC-e em Python/gRPC usando cascata de modelos: QR code → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); elevei acurácia de 28% para 75% em 1.138 imagens reais; deploy em Docker + Kubernetes com vLLM/Ollama para inferência local. Código aberto: github.com/and2carvalho/invoice-ocr.",
       "Implementei RAG híbrido com LlamaIndex + pgvector para enriquecimento de catálogo de produtos a partir de notas fiscais; avaliação contínua com RAGAS + Langfuse.",
       "Projetei sistema de autorização multi-tenant com Cedar/OpenFGA para controle de acesso granular a vitrines, campanhas e dados de sellers; políticas versionadas e auditáveis.",
       "Configurei observabilidade de LLM com OpenTelemetry → Langfuse: traces de chamadas, custos, latência, qualidade de resposta; alertas em degradação de métricas RAG.",
@@ -311,5 +311,18 @@ export const showcaseProjects: ShowcaseProject[] = [
     codeUrl: "https://github.com/and2carvalho/agent-room-demo",
     status: "reference",
     category: "agent-room",
+  },
+  {
+    id: "invoice-ocr-service",
+    title: "Invoice OCR Service (NF-e/NFC-e)",
+    description: "Serviço de extração de chave de acesso de notas fiscais brasileiras com pipeline híbrido QR Code → Tesseract → PaddleOCR → Vision LLM. Acurácia de 28% → 75% em 1.138 imagens reais, com benchmark reproduzível e código aberto.",
+    descriptionEn: "Invoice OCR service for Brazilian tax receipts (NF-e/NFC-e) with hybrid pipeline QR Code → Tesseract → PaddleOCR → Vision LLM. Accuracy 28% → 75% on 1,138 real images, with reproducible benchmark and open source code.",
+    longDescription: "Microsserviço Python/gRPC para extração de chave de acesso de 44 dígitos de notas fiscais. Pipeline híbrido com QR Code como prioridade (~99%+) e OCR como fallback. Inclui benchmark com 1.138 imagens reais, validação Modulo 11, pre-processamento de imagem (deskew, denoise, CLAHE) e deploy em Docker/Kubernetes. Código aberto com dataset sintético para reprodução dos resultados.",
+    longDescriptionEn: "Python/gRPC microservice for extracting 44-digit access keys from Brazilian tax invoices. Hybrid pipeline with QR Code priority (~99%+) and OCR fallback. Includes benchmark on 1,138 real images, Modulo 11 validation, image preprocessing (deskew, denoise, CLAHE), and Docker/Kubernetes deployment. Open source with synthetic dataset to reproduce results.",
+    tech: ["Python", "gRPC", "Tesseract", "PaddleOCR", "OpenCV", "Docker", "Kubernetes"],
+    marketTools: ["Tesseract OCR", "PaddleOCR", "Vision LLM API", "Docker", "Kubernetes", "vLLM", "Ollama"],
+    codeUrl: "https://github.com/and2carvalho/invoice-ocr",
+    status: "live",
+    category: "ocr",
   },
 ];
