@@ -19,19 +19,19 @@ Uberlândia, MG, Brasil · Remoto, híbrido ou presencial<br />
 ## Resumo
 
 ::: {.summary}
-Engenheiro de software com trajetória deliberada: **Administração (2016) → Dados/BI freelance (2016–2019: ETL, Power BI, Odoo ERP, automação SQL/Python) → Full-Stack Engineer (2020–presente: SaaS, e-commerce, fintech) → AI/LLM Engineer (2025–presente: RAG, agentes, avaliação, IA em produção)**. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência prática em RAG, agentes, avaliação de sistemas baseados em LLMs e automação, além de pipeline de OCR com Vision LLM que elevou a acurácia de 28% para 75%, RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, e observabilidade de LLM com OpenTelemetry/Langfuse. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → implementada como seif-guard quality gate (SARIF/CI) → protege 6 vitrines (Authority by Selection, Governed Commit, Transparency Protocol, Agent Room, Vision OCR, SEIF Guard). Quatro vitrines técnicas prontas para demonstração.
+Engenheiro de software com 7+ anos em produção. Construo sistemas de IA confiáveis em produção: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada inclui: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade de LLM com OpenTelemetry/Langfuse. Quatro vitrines técnicas prontas para demonstração.
 :::
 
 ## Competências
 
 ::: {.skills}
-- [IA, LLMs & Agentes]{.k} [Sistemas de agentes · RAG · Avaliação de LLMs · Engenharia de contexto · MCP · Vision LLM API · Ollama · **Vercel AI SDK · LangChain · LangGraph · LangSmith · Langfuse · LlamaIndex · RAGAS · DeepEval · Mastra · Agno · AutoGen · CrewAI · Anthropic SDK · OpenAI SDK**]{.v}
-- [Backend & Infra de IA]{.k} [Go · Python · Node.js · gRPC · REST · NATS JetStream · Microsserviços · Outbox Pattern · KrakenD · **Docker · Kubernetes · KServe · vLLM · Ollama · TGI · Redis · PostgreSQL (pgvector) · Qdrant · Weaviate · Pinecone · Kafka · Temporal · Dagger**]{.v}
-- [Frontend & Mobile]{.k} [React · Next.js · TypeScript · React Query · Zustand · Storybook · Flutter · React Native · Expo · **Vercel AI SDK (useChat, useCompletion) · CopilotKit · LangGraph Studio**]{.v}
-- [Dados & Infra]{.k} [PostgreSQL · MongoDB · Redis · ElasticSearch · Docker · Kubernetes · ETL/SQL · Power BI · **pgvector · Qdrant · Weaviate · Milvus · Chroma · Apache Arrow · Parquet · Delta Lake**]{.v}
-- [Auth, Governança & Segurança]{.k} [**Cedar (AWS) · OpenFGA · OPA/Gatekeeper · Auth0 FGA · Oso Cloud · WebAuthn/Passkeys · Sigstore (cosign/rekor) · mTLS · SPIFFE · 1Password CLI · SOPS · age · restic**]{.v}
-- [Integrações]{.k} [Mercado Livre · Amazon · Shopee · PagarMe · PinPag · Eventim · **Slack Bolt · Discord.js · Matrix SDK · GitHub Apps · GitLab API · Jira API · Linear API · Notion API**]{.v}
-- [Qualidade & Avaliação]{.k} [Jest · Vitest · Playwright · CI/CD · **RAGAS · DeepEval · LangSmith Evaluation · PromptFoo · OpenTelemetry · Langfuse · Phoenix (Arize)**]{.v}
+- [IA, LLMs & Agentes]{.k} [Sistemas de agentes · RAG · Avaliação de LLMs · Engenharia de contexto · MCP · Vision LLM API · Ollama · **Vercel AI SDK · LangChain · LangGraph · LangSmith · Langfuse · LlamaIndex · RAGAS · DeepEval · OpenTelemetry**]{.v}
+- [Backend & Infra de IA]{.k} [Go · Python · Node.js · gRPC · REST · NATS JetStream · Microsserviços · Outbox Pattern · KrakenD · **Docker · Kubernetes · vLLM · Ollama · Redis · PostgreSQL (pgvector) · Qdrant**]{.v}
+- [Frontend & Mobile]{.k} [React · Next.js · TypeScript · React Query · Zustand · Storybook · Flutter · React Native · Expo · **Vercel AI SDK (useChat, useCompletion)**]{.v}
+- [Dados & Infra]{.k} [PostgreSQL · MongoDB · Redis · ElasticSearch · Docker · Kubernetes · ETL/SQL · Power BI · **pgvector · Qdrant**]{.v}
+- [Auth, Governança & Segurança]{.k} [**Cedar (AWS) · OpenFGA · Sigstore (cosign/rekor)**]{.v}
+- [Integrações]{.k} [Mercado Livre · Amazon · Shopee · PagarMe · PinPag · Eventim · **GitHub Apps · GitLab API**]{.v}
+- [Qualidade & Avaliação]{.k} [Jest · Vitest · Playwright · CI/CD · **RAGAS · DeepEval · LangSmith Evaluation · OpenTelemetry · Langfuse**]{.v}
 :::
 
 ## Publicações e pesquisa
@@ -146,7 +146,7 @@ Stack: React · React Native · Node.js · Express · PostgreSQL · Microsservi�
 - **Livro-texto "Contexto para Agentes de IA"** (DOI: 10.5281/zenodo.23476445): tratamento abrangente de engenharia de contexto para agentes baseados em LLMs — seleção sob orçamento, RAG, memória, proveniência, autoridade, orquestração multiagente, segurança, avaliação.
 - **Pesquisa "(D, δ): two-feature signature for memory-access traces"** (DOI: 10.5281/zenodo.23198655): assinatura livre de calibração detectando degradação O(n log n) → O(n²) no mesmo código; implementações independentes TypeScript e Python, hipóteses pré-registradas, resultados reproduzidos via CI.
 - Construí **framework de avaliação de agentes** com **LangGraph + LangSmith**: benchmarks reprodutíveis para RAG, tool use, orquestração multiagente; métricas de fidelidade, latência, custo.
-- Implementei **sistema de contexto governado** (inspirado no protocolo SEIF) usando **Vercel AI SDK + Cedar**: seleção de contexto sob orçamento de tokens, proveniência rastreável, políticas de autorização para ferramentas sensíveis.
+- Implementei **sistema de contexto governado** usando **Vercel AI SDK + Cedar**: seleção de contexto sob orçamento de tokens, proveniência rastreável, políticas de autorização para ferramentas sensíveis.
 - Todas as publicações em acesso aberto com código reproduzível: GitHub + Zenodo DOI + CI válido.
 
 ::: {.stack}
@@ -156,21 +156,21 @@ Stack: TypeScript · Python · Vercel AI SDK · LangGraph · LangSmith · LangCh
 
 ## Projetos em Destaque (Vitrines)
 
-Quatro vitrines demonstráveis — cada uma substituindo um componente customizado do SEIF por ferramentas de mercado prontas para produção. Todos repos incluem CI com seif-guard (quality gate SARIF) e demos executáveis.
+Quatro vitrines demonstráveis — cada uma construída com ferramentas de mercado prontas para produção e protegidas por quality gates de CI. Ponte pesquisa-produção: (D, δ) DOI → quality gate de CI.
 
 ::: {.role}
 ::: {.rolehead}
 [**Authority by Selection** · TypeScript/Vercel AI SDK]{.role-title}
 [github.com/and2carvalho/authority-by-selection](https://github.com/and2carvalho/authority-by-selection)
 :::
-Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa a tool calling padrão e CaMeL. Quality gate CI com seif-guard.
+Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa a tool calling padrão e CaMeL. Quality gate CI.
 
 ::: {.role}
 ::: {.rolehead}
 [**Governed Commit Agent** · TypeScript/simple-git]{.role-title}
 [github.com/and2carvalho/governed-commit-agent](https://github.com/and2carvalho/governed-commit-agent)
 :::
-"O agente só commita o delta que você aprovou, byte a byte." Humano revisa diff + mensagem antes do commit; reconciliação byte-a-byte prova correspondência. Quality gate CI com seif-guard.
+"O agente só commita o delta que você aprovou, byte a byte." Humano revisa diff + mensagem antes do commit; reconciliação byte-a-byte prova correspondência. Quality gate CI.
 
 ::: {.role}
 ::: {.rolehead}
@@ -185,20 +185,6 @@ Log de transparência estilo Sigstore com provas de inclusão. História de pari
 [github.com/and2carvalho/agent-room-demo](https://github.com/and2carvalho/agent-room-demo)
 :::
 Demo multi-agente: Claude Code + Codex em terminais lado a lado, canais privados humano↔agente, proteção contra loop bloqueia ping-pong.
-
-::: {.role}
-::: {.rolehead}
-[**Vision LLM OCR Pipeline** · Python/gRPC/K8s (Produção)]{.role-title}
-[github.com/and2carvalho/invoice-ocr](https://github.com/and2carvalho/invoice-ocr)
-:::
-QR → Tesseract → PaddleOCR → GPT-4o/Claude 3.5 Sonnet: 28% → 75% em 1.138 NF-e reais. Deploy em K8s com vLLM/Ollama.
-
-::: {.role}
-::: {.rolehead}
-[**SEIF Guard** · Python/Go/SARIF (Quality Gate)]{.role-title}
-[github.com/and2carvalho/seif-guard](https://github.com/and2carvalho/seif-guard)
-:::
-Detecção de regressão em CI: comparação com baseline bloqueia complexidade/duplicação/churn. Deriva da pesquisa (D, δ) (DOI: 10.5281/zenodo.23198655). Upload SARIF para GitHub Security.
 
 ::: {.role}
 ::: {.rolehead}

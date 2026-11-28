@@ -187,13 +187,13 @@ const enData: PortfolioData = {
     { language: "English", level: "C2 Proficient — EF SET certificate", link: { label: "cert.efset.org/en/Eukv37", href: "https://cert.efset.org/en/Eukv37" } },
   ],
   skillGroups: [
-    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "LLM evaluation", "Context engineering", "MCP", "Vision LLM API", "Ollama", "Vercel AI SDK", "LangChain", "LangGraph", "LangSmith", "Langfuse", "LlamaIndex", "RAGAS", "DeepEval", "OpenTelemetry", "Mastra", "Agno", "AutoGen", "CrewAI", "Anthropic SDK", "OpenAI SDK", "Google GenAI SDK"] },
-    { title: "Backend & AI Infrastructure", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD", "Docker", "Kubernetes", "KServe", "vLLM", "Ollama", "TGI", "Redis", "PostgreSQL (pgvector)", "Qdrant", "Weaviate", "Pinecone", "Kafka", "NATS", "Temporal", "Dagger"] },
-    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Storybook", "Flutter", "React Native", "Expo", "Vercel AI SDK (useChat, useCompletion)", "CopilotKit", "LangGraph Studio"] },
-    { title: "Data & Infrastructure", tags: ["PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI", "pgvector", "Qdrant", "Weaviate", "Milvus", "Chroma", "Apache Arrow", "Parquet", "Delta Lake"] },
-    { title: "Auth, Governance & Security", tags: ["Cedar (AWS)", "OpenFGA", "OPA/Gatekeeper", "Auth0 FGA", "Oso Cloud", "WebAuthn/Passkeys", "Sigstore (cosign/rekor)", "mTLS", "SPIFFE", "1Password CLI", "SOPS", "age", "restic"] },
-    { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim", "Slack Bolt", "Discord.js", "Matrix SDK", "GitHub Apps", "GitLab API", "Jira API", "Linear API", "Notion API"] },
-    { title: "Quality & Evaluation", tags: ["Jest", "Vitest", "Playwright", "CI/CD", "RAGAS", "DeepEval", "LangSmith Evaluation", "PromptFoo", "OpenTelemetry", "Langfuse", "Phoenix (Arize)"] },
+    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "LLM evaluation", "Context engineering", "MCP", "Vision LLM API", "Ollama", "Vercel AI SDK", "LangChain", "LangGraph", "LangSmith", "Langfuse", "LlamaIndex", "RAGAS", "DeepEval", "OpenTelemetry"] },
+    { title: "Backend & AI Infrastructure", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD", "Docker", "Kubernetes", "vLLM", "Ollama", "Redis", "PostgreSQL (pgvector)", "Qdrant"] },
+    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Storybook", "Flutter", "React Native", "Expo", "Vercel AI SDK (useChat, useCompletion)"] },
+    { title: "Data & Infrastructure", tags: ["PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI", "pgvector", "Qdrant"] },
+    { title: "Auth, Governance & Security", tags: ["Cedar (AWS)", "OpenFGA", "Sigstore (cosign/rekor)"] },
+    { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim", "GitHub Apps", "GitLab API"] },
+    { title: "Quality & Evaluation", tags: ["Jest", "Vitest", "Playwright", "CI/CD", "RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse"] },
   ],
   showcaseProjects,
   nav: { research: "Research", experience: "Experience", skills: "Skills", contact: "Contact", showcase: "Showcase" },
@@ -221,7 +221,7 @@ const enData: PortfolioData = {
     glanceTitle: "At a glance",
     metricsLabel: "Key metrics",
     showcaseTitle: "Featured Projects",
-    showcaseIntro: "Six demonstratable vitrines — each replacing a custom SEIF component with production-grade market tools. All protected by seif-guard quality gate (SARIF/CI). Research-to-production bridge: (D, δ) DOI → seif-guard → CI gates.",
+    showcaseIntro: "Four demonstratable projects — each replacing a custom component with production-grade market tools. Research-to-production bridge: (D, δ) DOI → CI quality gate.",
   },
 };
 
@@ -263,7 +263,7 @@ const ptData: PortfolioData = {
     glanceTitle: "Em resumo",
     metricsLabel: "Indicadores principais",
     showcaseTitle: "Projetos em Destaque",
-    showcaseIntro: "Seis vitrines demonstráveis — cada uma substituindo um componente customizado do SEIF por ferramentas de mercado prontas para produção. Todas protegidas por seif-guard quality gate (SARIF/CI). Ponte pesquisa-produção: (D, δ) DOI → seif-guard → CI gates.",
+    showcaseIntro: "Quatro projetos demonstráveis — cada um substituindo um componente customizado por ferramentas de mercado prontas para produção. Ponte pesquisa-produção: (D, δ) DOI → quality gate de CI.",
   },
 };
 
