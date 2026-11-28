@@ -256,11 +256,12 @@ export type ShowcaseProject = {
   description: string;
   descriptionEn?: string;
   longDescription: string;
+  longDescriptionEn?: string;
   tech: string[];
   marketTools: string[];
   codeUrl?: string;
   status: "live" | "reference" | "in-progress";
-  category: "authority" | "governed-commit" | "transparency" | "agent-room";
+  category: "authority" | "governed-commit" | "transparency" | "agent-room" | "ocr";
 };
 
 export const showcaseProjects: ShowcaseProject[] = [
