@@ -67,15 +67,15 @@ type PortfolioData = {
 const sharedLinks = ptSite.links;
 
 const enData: PortfolioData = {
-  eyebrow: "Target roles: AI/LLM Engineer (agents, RAG, evaluation) · Software Engineer Full-Stack — two tracks, same delivery: AI made viable in product on production engineering",
+  eyebrow: "Software engineer with 7+ years. AI/LLM and full-stack in one track: the engineering layer that makes AI viable in product.",
   heroName: "André Carvalho",
   site: {
     ...ptSite,
-    eyebrow: "Target roles: AI/LLM Engineer (agents, RAG, evaluation) · Software Engineer Full-Stack — two tracks, same delivery: AI made viable in product on production engineering",
+    eyebrow: "Software engineer with 7+ years. AI/LLM and full-stack in one track: the engineering layer that makes AI viable in product.",
     role: "Software Engineer — AI/LLM & Full-Stack · Agent systems · RAG",
     location: "Uberlândia, Brazil",
     valueProp:
-      "Software engineer with 7+ years of production delivery. I build reliable LLM/AI systems **on a production-engineering foundation**: applications, RAG, agents, evaluation, and automation — using Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, and Kubernetes. AI and full-stack are the same proposition: **reliable infrastructure makes AI viable in product**. **Research-to-production bridge**: published (D, δ) signature (DOI) → CI quality gate → protected reference implementations.",
+      "7+ years of software delivered. I build the engineering layer that makes AI/LLM viable in the product — RAG, agents, evaluation, observability — on top of the full-stack foundation that ships. Stack: Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, and Kubernetes.",
     summary:
       "M.Sc. student in Computer Science at UFU and author of DOI-registered research on context engineering and systems observability. Applied experience: Vision LLM OCR pipeline (28% → 75% on 1,138 real images), hybrid RAG with LlamaIndex/pgvector evaluated with RAGAS/Langfuse, multi-tenant authorization with Cedar/OpenFGA, and LLM observability with OpenTelemetry/Langfuse. Four reference implementations ready for demonstration.",
   },
@@ -124,13 +124,13 @@ const enData: PortfolioData = {
       role: "Full-Stack Engineer",
       company: "Beezoo Labs — Multi-tenant loyalty and digital-commerce SaaS for malls and retail",
       highlights: [
-        "Delivered the Showcase microservice from scratch (digital storefronts with QR codes, pricing policies, and catalog enrichment via NATS events) and its mobile-first frontend — end-to-end feature: .proto → Go service → admin panel → public app.",
-        "Led the app-whitelabel initiative in the Go microservices monorepo (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), enabling multi-tier mobile app configuration per tenant.",
-        "Developed white-label Flutter apps for consumers and partners — loyalty, campaigns, Eventim integration, biometric login, and a unified design system.",
         "Solo-built an OCR service for Brazilian tax receipts (NF-e/NFC-e) in Python/gRPC, chaining QR → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); raised accuracy from 28% to 75% on 1,138 real images; deployed on Docker + Kubernetes with vLLM/Ollama for local inference.",
         "Implemented hybrid RAG with LlamaIndex + pgvector for product catalog enrichment from invoices; continuous evaluation with RAGAS + Langfuse.",
         "Designed multi-tenant authorization system with Cedar/OpenFGA for granular access control to storefronts, campaigns, and seller data; versioned, auditable policies.",
         "Configured LLM observability with OpenTelemetry → Langfuse: traces of calls, costs, latency, response quality; alerts on RAG metric degradation.",
+        "Delivered the Showcase microservice from scratch (digital storefronts with QR codes, pricing policies, and catalog enrichment via NATS events) and its mobile-first frontend — end-to-end feature: .proto → Go service → admin panel → public app.",
+        "Led the app-whitelabel initiative in the Go microservices monorepo (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), enabling multi-tier mobile app configuration per tenant.",
+        "Developed white-label Flutter apps for consumers and partners — loyalty, campaigns, Eventim integration, biometric login, and a unified design system.",
       ],
       tech: ["Go", "Python", "TypeScript", "Dart", "gRPC", "NATS", "PostgreSQL", "Next.js", "React", "Flutter", "Docker", "Kubernetes", "Vercel AI SDK", "LangChain", "LlamaIndex", "pgvector", "Qdrant", "Cedar", "OpenFGA", "Langfuse", "RAGAS", "OpenTelemetry", "vLLM", "Ollama", "Tesseract", "PaddleOCR"],
     },
@@ -231,7 +231,7 @@ const enData: PortfolioData = {
 };
 
 const ptData: PortfolioData = {
-  eyebrow: "Vagas alvo: Engenheiro de IA/LLM (agentes, RAG, avaliação) · Software Engineer Full-Stack — duas trilhas, mesma entrega: IA viável em produto sobre engenharia de produção",
+  eyebrow: "Engenheiro de software com 7+ anos. IA/LLM e full-stack em uma mesma trilha: a camada de engenharia que torna a IA viável no produto.",
   heroName: "André Carvalho",
   site: ptSite,
   metrics: ptSite.metrics,

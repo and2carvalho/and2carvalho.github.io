@@ -55,18 +55,18 @@ export const site = {
   name: "Andre C.A. de Carvalho",
   role: "Engenheiro de Software — IA/LLM & Full-Stack · Sistemas de agentes · RAG",
   eyebrow:
-    "Vagas alvo: Engenheiro de IA/LLM (agentes, RAG, avaliação) · Software Engineer Full-Stack — duas trilhas, mesma entrega: IA viável em produto sobre engenharia de produção",
+    "Engenheiro de software com 7+ anos. IA/LLM e full-stack em uma mesma trilha: a camada de engenharia que torna a IA viável no produto.",
   location: "Uberlândia, MG, Brasil",
   valueProp:
-    "Engenheiro de software com 7+ anos em produção. Construo sistemas de IA/LLM confiáveis **sobre uma base de engenharia de produção**: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. IA e full-stack são a mesma proposta: **infra confiável torna a IA viável em produto**. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas.",
+    "7+ anos de software entregue. Construo a camada de engenharia que torna IA/LLM viável no produto — RAG, agentes, avaliação contínua e automação — sobre a base full-stack que entrega. Stack: Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes.",
   summary:
     "Engenheiro de software com 7+ anos em produção. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade LLM com OpenTelemetry/Langfuse. Quatro implementações de referência prontas para demonstração.",
   links: {
     github: "https://github.com/and2carvalho",
     linkedin: "https://linkedin.com/in/and2carvalho",
     email: "and2carvalho@gmail.com",
-    cvPt: "/cv/andre-carvalho-engenheiro-ia.pdf",
-    cvEn: "/cv/andre-carvalho-ia-llm-engineer.pdf",
+    cvPt: "/cv/andre-carvalho-desenvolvedor.pdf",
+    cvEn: "/cv/andre-carvalho-developer.pdf",
   },
   metrics: [
     { label: "Engenharia em produção", value: "7+ anos" },
@@ -117,13 +117,13 @@ export const experiences: Experience[] = [
     role: "Full-Stack Engineer · AI Systems",
     company: "Beezoo Labs — Plataforma SaaS multi-tenant de fidelidade e comércio digital para shoppings e varejo",
     highlights: [
-      "Entreguei do zero o microsserviço Showcase (vitrines digitais com QR codes, políticas de preços e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.",
-      "Liderei a iniciativa app-whitelabel no monorepo de microsserviços Go (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), habilitando configuração multi-tier de apps mobile por tenant.",
-      "Desenvolvi os apps Flutter white-label para consumidor e parceiros — loyalty, campanhas, integração Eventim, login biométrico e design system unificado.",
       "Construí serviço de OCR para NF-e/NFC-e em Python/gRPC usando cascata de modelos: QR code → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); elevei acurácia de 28% para 75% em 1.138 imagens reais; deploy em Docker + Kubernetes com vLLM/Ollama para inferência local.",
       "Implementei RAG híbrido com LlamaIndex + pgvector para enriquecimento de catálogo de produtos a partir de notas fiscais; avaliação contínua com RAGAS + Langfuse.",
       "Projetei sistema de autorização multi-tenant com Cedar/OpenFGA para controle de acesso granular a vitrines, campanhas e dados de sellers; políticas versionadas e auditáveis.",
       "Configurei observabilidade de LLM com OpenTelemetry → Langfuse: traces de chamadas, custos, latência, qualidade de resposta; alertas em degradação de métricas RAG.",
+      "Entreguei do zero o microsserviço Showcase (vitrines digitais com QR codes, políticas de preços e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.",
+      "Liderei a iniciativa app-whitelabel no monorepo de microsserviços Go (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), habilitando configuração multi-tier de apps mobile por tenant.",
+      "Desenvolvi os apps Flutter white-label para consumidor e parceiros — loyalty, campanhas, integração Eventim, login biométrico e design system unificado.",
     ],
     tech: ["Go", "Python", "TypeScript", "Dart", "gRPC", "NATS", "PostgreSQL", "Next.js", "React", "Flutter", "Docker", "Kubernetes", "Vercel AI SDK", "LangChain", "LlamaIndex", "pgvector", "Qdrant", "Cedar", "OpenFGA", "Langfuse", "RAGAS", "OpenTelemetry", "vLLM", "Ollama", "Tesseract", "PaddleOCR"],
   },
