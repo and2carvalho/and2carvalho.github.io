@@ -6,6 +6,7 @@ import {
   experiences as ptExperiences,
   languages as ptLanguages,
   publications as ptPublications,
+  showcaseProjects,
   site as ptSite,
   skillGroups as ptSkillGroups,
   type AtAGlanceItem,
@@ -15,6 +16,7 @@ import {
   type Metric,
   type ProofPill,
   type Publication,
+  type ShowcaseProject,
   type SkillGroup,
 } from "@/content/site";
 
@@ -32,7 +34,8 @@ type PortfolioData = {
   education: EducationItem[];
   languages: Language[];
   skillGroups: SkillGroup[];
-  nav: { research: string; experience: string; skills: string; contact: string };
+  showcaseProjects: ShowcaseProject[];
+  nav: { research: string; experience: string; skills: string; contact: string; showcase: string };
   copy: {
     researchKicker: string;
     researchTitle: string;
@@ -56,6 +59,8 @@ type PortfolioData = {
     featureAction: string;
     glanceTitle: string;
     metricsLabel: string;
+    showcaseTitle: string;
+    showcaseIntro: string;
   };
 };
 
@@ -146,11 +151,13 @@ const enData: PortfolioData = {
     },
     {
       date: "2016 – 2019",
-      role: "Freelance Consultant — Data & Business Systems",
+      role: "Freelance Consultant — Data & Business Systems (Bridge: Admin → Engineering)",
       company: "Upwork",
       highlights: [
-        "Built ETL pipelines and Power BI dashboards for operations analytics, and automated executive data models with SQL and Python.",
-        "Implemented an Odoo/OpenERP instance with custom business workflows and automation.",
+        "Pivot point: leveraged Administration background to deliver data/BI solutions, then automated them with code — the bridge into full-time software engineering.",
+        "Built ETL pipelines and Power BI dashboards for help desk and operations analytics (domain knowledge from Admin).",
+        "Implemented an Odoo/OpenERP instance with custom business workflows and automations (process modeling → code).",
+        "Automated data models with SQL and Python for executive dashboards (analytics → engineering).",
       ],
       tech: ["Python", "SQL", "Power BI", "PostgreSQL", "MySQL", "Odoo"],
     },
@@ -180,14 +187,16 @@ const enData: PortfolioData = {
     { language: "English", level: "C2 Proficient — EF SET certificate", link: { label: "cert.efset.org/en/Eukv37", href: "https://cert.efset.org/en/Eukv37" } },
   ],
   skillGroups: [
-    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "LLM evaluation", "Context engineering", "MCP", "Vision LLM API", "Ollama"] },
-    { title: "Backend", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD"] },
-    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Storybook", "Flutter", "React Native", "Expo"] },
-    { title: "Data & Infrastructure", tags: ["PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI"] },
-    { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim"] },
-    { title: "Quality", tags: ["Jest", "Vitest", "Playwright", "CI/CD"] },
+    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "LLM evaluation", "Context engineering", "MCP", "Vision LLM API", "Ollama", "Vercel AI SDK", "LangChain", "LangGraph", "LangSmith", "Langfuse", "LlamaIndex", "RAGAS", "DeepEval", "OpenTelemetry", "Mastra", "Agno", "AutoGen", "CrewAI", "Anthropic SDK", "OpenAI SDK", "Google GenAI SDK"] },
+    { title: "Backend & AI Infrastructure", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD", "Docker", "Kubernetes", "KServe", "vLLM", "Ollama", "TGI", "Redis", "PostgreSQL (pgvector)", "Qdrant", "Weaviate", "Pinecone", "Kafka", "NATS", "Temporal", "Dagger"] },
+    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Storybook", "Flutter", "React Native", "Expo", "Vercel AI SDK (useChat, useCompletion)", "CopilotKit", "LangGraph Studio"] },
+    { title: "Data & Infrastructure", tags: ["PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI", "pgvector", "Qdrant", "Weaviate", "Milvus", "Chroma", "Apache Arrow", "Parquet", "Delta Lake"] },
+    { title: "Auth, Governance & Security", tags: ["Cedar (AWS)", "OpenFGA", "OPA/Gatekeeper", "Auth0 FGA", "Oso Cloud", "WebAuthn/Passkeys", "Sigstore (cosign/rekor)", "mTLS", "SPIFFE", "1Password CLI", "SOPS", "age", "restic"] },
+    { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim", "Slack Bolt", "Discord.js", "Matrix SDK", "GitHub Apps", "GitLab API", "Jira API", "Linear API", "Notion API"] },
+    { title: "Quality & Evaluation", tags: ["Jest", "Vitest", "Playwright", "CI/CD", "RAGAS", "DeepEval", "LangSmith Evaluation", "PromptFoo", "OpenTelemetry", "Langfuse", "Phoenix (Arize)"] },
   ],
-  nav: { research: "Research", experience: "Experience", skills: "Skills", contact: "Contact" },
+  showcaseProjects,
+  nav: { research: "Research", experience: "Experience", skills: "Skills", contact: "Contact", showcase: "Showcase" },
   copy: {
     researchKicker: "PUBLISHED RESEARCH",
     researchTitle: "From production software to AI systems engineering",
@@ -211,6 +220,8 @@ const enData: PortfolioData = {
     featureAction: "Read on Zenodo ↗",
     glanceTitle: "At a glance",
     metricsLabel: "Key metrics",
+    showcaseTitle: "Featured Projects",
+    showcaseIntro: "Six demonstratable vitrines — each replacing a custom SEIF component with production-grade market tools. All protected by seif-guard quality gate (SARIF/CI). Research-to-production bridge: (D, δ) DOI → seif-guard → CI gates.",
   },
 };
 
@@ -226,7 +237,8 @@ const ptData: PortfolioData = {
   education: ptEducation,
   languages: ptLanguages,
   skillGroups: ptSkillGroups,
-  nav: { research: "Pesquisa", experience: "Experiência", skills: "Competências", contact: "Contato" },
+  showcaseProjects,
+  nav: { research: "Pesquisa", experience: "Experiência", skills: "Competências", contact: "Contato", showcase: "Vitrines" },
   copy: {
     researchKicker: "PESQUISA PUBLICADA",
     researchTitle: "Da engenharia de software à engenharia de sistemas de IA",
@@ -250,6 +262,8 @@ const ptData: PortfolioData = {
     featureAction: "Ler no Zenodo ↗",
     glanceTitle: "Em resumo",
     metricsLabel: "Indicadores principais",
+    showcaseTitle: "Projetos em Destaque",
+    showcaseIntro: "Seis vitrines demonstráveis — cada uma substituindo um componente customizado do SEIF por ferramentas de mercado prontas para produção. Todas protegidas por seif-guard quality gate (SARIF/CI). Ponte pesquisa-produção: (D, δ) DOI → seif-guard → CI gates.",
   },
 };
 
@@ -340,6 +354,34 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
                       {experience.highlights.map((highlight, index) => <li key={highlight} className={index === 0 ? "impact" : undefined}>{highlight}</li>)}
                     </ul>
                     <div className="tech">{experience.tech.map((technology) => <span key={technology}>{technology}</span>)}</div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="showcase" data-reveal>
+          <div className="container">
+            <h2>{data.copy.showcaseTitle}</h2>
+            <p className="section-subtitle">{data.copy.showcaseIntro}</p>
+            <div className="showcase-grid">
+              {data.showcaseProjects.map((project) => (
+                <article key={project.id} className="showcase-card">
+                  <div className="showcase-category">{project.category}</div>
+                  <h3>{project.title}</h3>
+                  <p>{project.description}</p>
+                  <div className="showcase-tech">
+                    {project.tech.map((t) => <span key={t} className="tech-tag">{t}</span>)}
+                  </div>
+                  <div className="showcase-market-tools" title="Market tools applied">
+                    <span className="label">Market tools:</span>
+                    {project.marketTools.map((t) => <span key={t} className="market-tag">{t}</span>)}
+                  </div>
+                  <div className="showcase-links">
+                    {project.codeUrl && <a href={project.codeUrl} target="_blank" rel="noreferrer">Code</a>}
+                    {project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer">Demo</a>}
+                    {project.videoUrl && <a href={project.videoUrl} target="_blank" rel="noreferrer">Video</a>}
                   </div>
                 </article>
               ))}
