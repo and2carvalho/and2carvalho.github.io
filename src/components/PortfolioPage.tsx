@@ -67,16 +67,16 @@ type PortfolioData = {
 const sharedLinks = ptSite.links;
 
 const enData: PortfolioData = {
-  eyebrow: "AI ENGINEERING · APPLIED RESEARCH · RELIABLE SYSTEMS",
+  eyebrow: "SOFTWARE ENGINEERING · AI/LLM & FULL-STACK · RELIABLE SYSTEMS",
   heroName: "André Carvalho",
   site: {
     ...ptSite,
-    role: "AI / LLM Engineer · Agent systems · RAG · Evaluation",
+    role: "Software Engineer — AI/LLM & Full-Stack · Agent systems · RAG",
     location: "Uberlândia, Brazil · Available for global remote work",
     valueProp:
-      "I build AI systems on a production-engineering foundation: LLM applications, RAG, agents, evaluation, and workflow automation.",
+      "Software engineer with 7+ years of production delivery. I build reliable LLM/AI systems **on a production-engineering foundation**: applications, RAG, agents, evaluation, and automation — using Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, and Kubernetes. AI and full-stack are the same proposition: reliable infrastructure makes AI viable in product. **Research-to-production bridge**: published (D, δ) signature (DOI) → CI quality gate → protected reference implementations.",
     summary:
-      "M.Sc. student in Computer Science at UFU and author of DOI-registered research on context engineering and systems observability.",
+      "M.Sc. student in Computer Science at UFU and author of DOI-registered research on context engineering and systems observability. Applied experience: Vision LLM OCR pipeline (28% → 75% on 1,138 real images), hybrid RAG with LlamaIndex/pgvector evaluated with RAGAS/Langfuse, multi-tenant authorization with Cedar/OpenFGA, and LLM observability with OpenTelemetry/Langfuse. Four reference implementations ready for demonstration.",
   },
   metrics: [
     { label: "Production engineering", value: "7+ years" },
@@ -85,14 +85,15 @@ const enData: PortfolioData = {
   ],
   proofPills: [
     { label: "Agents & context", detail: "RAG · budgeted retrieval · governance" },
-    { label: "Production AI", detail: "Vision LLM · Python · gRPC · Kubernetes" },
-    { label: "Reproducible research", detail: "TypeScript · Python · preregistration · CI" },
+    { label: "Production AI", detail: "Vision LLM · Python · gRPC · Kubernetes · full-stack" },
+    { label: "Reproducible research", detail: "TypeScript · Python · preregistration · CI · DOI" },
   ],
   atAGlance: [
-    { title: "Positioning", detail: "AI/LLM engineering grounded in production software delivery." },
-    { title: "Current research", detail: "M.Sc. in Computer Science at UFU, focused on AI systems and observability." },
+    { title: "Positioning", detail: "Software Engineer — AI/LLM & Full-Stack: production-grade infrastructure makes AI viable in product (7+ years)." },
+    { title: "Current research", detail: "M.Sc. in Computer Science at UFU — AI systems, observability, and agent evaluation." },
     { title: "Published author", detail: "DOI-registered university textbook on context engineering for AI agents." },
-    { title: "Proven delivery", detail: "Hybrid Vision LLM OCR: 28% → 75% on 1,138 real images." },
+    { title: "Proven delivery", detail: "Hybrid Vision LLM OCR: 28% → 75% on 1,138 real images; RAG + continuous evaluation in production." },
+    { title: "Reference implementations", detail: "Authority by Selection, Governed Commit, Transparency Protocol, Agent Room." },
   ],
   publications: [
     {
@@ -151,13 +152,12 @@ const enData: PortfolioData = {
     },
     {
       date: "2016 – 2019",
-      role: "Freelance Consultant — Data & Business Systems (Bridge: Admin → Engineering)",
+      role: "Freelance Consultant — Data & Business Systems",
       company: "Upwork",
       highlights: [
-        "Pivot point: leveraged Administration background to deliver data/BI solutions, then automated them with code — the bridge into full-time software engineering.",
-        "Built ETL pipelines and Power BI dashboards for help desk and operations analytics (domain knowledge from Admin).",
-        "Implemented an Odoo/OpenERP instance with custom business workflows and automations (process modeling → code).",
-        "Automated data models with SQL and Python for executive dashboards (analytics → engineering).",
+        "Business-domain expertise in Administration applied to data/BI: ETL pipelines, Power BI dashboards, and data-model automation with SQL and Python.",
+        "Odoo/OpenERP implementation with custom business workflows and automations — process modeling turned into code.",
+        "Transition from business analysis to building production data systems, focused on help desk and operations.",
       ],
       tech: ["Python", "SQL", "Power BI", "PostgreSQL", "MySQL", "Odoo"],
     },

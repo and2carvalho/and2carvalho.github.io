@@ -53,12 +53,12 @@ export type Language = {
 export const site = {
   brand: "and2carvalho",
   name: "Andre C.A. de Carvalho",
-  role: "AI / LLM Engineer · Sistemas de agentes · RAG · Avaliação",
+  role: "Engenheiro de Software — IA/LLM & Full-Stack · Sistemas de agentes · RAG",
   location: "Uberlândia, MG, Brasil · Disponível para trabalho remoto global",
   valueProp:
-    "Engenheiro de software com 7+ anos em produtos de produção. Hoje, construo sistemas de IA confiáveis em produção: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, e infra Kubernetes. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas."
+    "Engenheiro de software com 7+ anos em produtos de produção. Construo sistemas de IA/LLM confiáveis **sobre uma base de engenharia de produção**: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. IA e full-stack são a mesma proposta: infra confiável torna a IA viável em produto. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas.",
   summary:
-    "Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada inclui: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade LLM com OpenTelemetry/Langfuse. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas em CI. Quatro vitrines técnicas prontas para demonstração."
+    "Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade LLM com OpenTelemetry/Langfuse. Quatro implementações de referência prontas para demonstração.",
   links: {
     github: "https://github.com/and2carvalho",
     linkedin: "https://linkedin.com/in/and2carvalho",
@@ -76,15 +76,13 @@ export const site = {
     { label: "IA em produção", detail: "Vision LLM · Python · gRPC · Kubernetes · vLLM · Ollama · Langfuse" },
     { label: "Pesquisa reprodutível", detail: "TypeScript · Python · pré-registro · CI · DOI publications" },
     { label: "Avaliação & Observabilidade de IA", detail: "RAGAS · DeepEval · LangSmith · OpenTelemetry · Phoenix" },
-    { label: "Quality Gates & CI", detail: "baseline comparison · SARIF · GitHub Security scanning" },
   ] satisfies ProofPill[],
   atAGlance: [
-    { title: "Posicionamento", detail: "Engenharia de IA/LLMs com base forte em software de produção (7+ anos)." },
-    { title: "Pesquisa atual", detail: "Mestrado em Ciência da Computação na UFU: IA systems, observabilidade, avaliação de agentes." },
+    { title: "Posicionamento", detail: "Engenheiro de Software — IA/LLM & Full-Stack: infra de produção confiável torna a IA viável em produto (7+ anos)." },
+    { title: "Pesquisa atual", detail: "Mestrado em Ciência da Computação na UFU: sistemas de IA, observabilidade e avaliação de agentes." },
     { title: "Autor publicado", detail: "Livro-texto DOI sobre engenharia de contexto para agentes de IA (RAG, memória, autoridade, orquestração)." },
     { title: "Entrega comprovada", detail: "OCR híbrido Vision LLM: 28% → 75% em 1.138 imagens reais; RAG + avaliação contínua em produção." },
-    { title: "Ponte pesquisa→produção", detail: "(D, δ) DOI publicado → quality gate de CI → vitrines protegidas." },
-    { title: "Vitrines demonstráveis", detail: "Authority by Selection, Governed Commit, Transparency Protocol, Agent Room." },
+    { title: "Implementações de referência", detail: "Authority by Selection, Governed Commit, Transparency Protocol, Agent Room." },
   ] satisfies AtAGlanceItem[],
 };
 
@@ -117,7 +115,7 @@ export const experiences: Experience[] = [
     role: "Full-Stack Engineer · AI Systems",
     company: "Beezoo Labs — Plataforma SaaS multi-tenant de fidelidade e comércio digital para shoppings e varejo",
     highlights: [
-      "Entreguei do zero o microsserviço Showcase (vitrines digitais com QR codes, pricing policies e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.",
+      "Entreguei do zero o microsserviço Showcase (vitrines digitais com QR codes, políticas de preços e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.",
       "Liderei a iniciativa app-whitelabel no monorepo de microsserviços Go (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), habilitando configuração multi-tier de apps mobile por tenant.",
       "Desenvolvi os apps Flutter white-label para consumidor e parceiros — loyalty, campanhas, integração Eventim, login biométrico e design system unificado.",
       "Construí serviço de OCR para NF-e/NFC-e em Python/gRPC usando cascata de modelos: QR code → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); elevei acurácia de 28% para 75% em 1.138 imagens reais; deploy em Docker + Kubernetes com vLLM/Ollama para inferência local.",
@@ -167,13 +165,12 @@ export const experiences: Experience[] = [
   },
   {
     date: "2016 – 2019",
-    role: "Consultor Freelance — Dados & Sistemas de Gestão (Ponte: Admin → Engenharia)",
+    role: "Consultor Freelance — Dados & Sistemas de Gestão",
     company: "Upwork",
     highlights: [
-      "Ponto de virada: usei background em Administração para entregar soluções de dados/BI e depois as automatizei com código — a ponte para engenharia de software full-time.",
-      "Construí pipelines de ETL e dashboards Power BI para analytics de help desk e operação (conhecimento de domínio da Administração).",
-      "Implementei um ERP (Odoo/OpenERP) com workflows de negócio e automações (modelagem de processos → código).",
-      "Automatizei modelos de dados com SQL e Python para dashboards executivos (analytics → engenharia).",
+      "Domínio de negócio em Administração aplicado a dados/BI: pipelines ETL, dashboards Power BI e automação de modelos de dados com SQL e Python.",
+      "Implementação de ERP (Odoo/OpenERP) com workflows de negócio e automações — modelagem de processo virando código.",
+      "Transição de análise de negócios para construção de sistemas de dados em produção, com foco em help desk e operações.",
     ],
     tech: ["Python", "SQL", "Power BI", "PostgreSQL", "MySQL", "Odoo"],
   },
@@ -260,7 +257,9 @@ export type ShowcaseProject = {
   tech: string[];
   marketTools: string[];
   codeUrl?: string;
-  status: "live" | "demo-ready" | "in-progress";
+  demoUrl?: string;
+  videoUrl?: string;
+  status: "live" | "reference" | "in-progress";
   category: "authority" | "governed-commit" | "transparency" | "agent-room";
 };
 
@@ -268,45 +267,45 @@ export const showcaseProjects: ShowcaseProject[] = [
   {
     id: "authority-by-selection",
     title: "Authority by Selection (TS)",
-    description: "Execution reconciliation pattern that blocks prompt injection by design — alternative to standard tool calling and CaMeL.",
-    longDescription: "Extracts the `executionReconcile` primitive. Compares against standard tool calling and CaMeL approach. Includes a demonstrated prompt injection attack that the design blocks. Built with Vercel AI SDK + TypeScript. CI gate prevents regressions in complexity/duplication.",
+    description: "Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa ao tool calling padrão e ao CaMeL.",
+    longDescription: "Extrai o primitive `executionReconcile`. Compara contra tool calling padrão e a abordagem CaMeL. Inclui um ataque de prompt injection demonstrado que o design bloqueia. Construído com Vercel AI SDK + TypeScript. Quality gate de CI impede regressões de complexidade/duplicação.",
     tech: ["TypeScript", "Vercel AI SDK", "Zod", "Vitest"],
     marketTools: ["Vercel AI SDK (tool calling)", "Zod (schema validation)", "Prompt injection defenses"],
     codeUrl: "https://github.com/and2carvalho/authority-by-selection",
-    status: "demo-ready",
+    status: "reference",
     category: "authority",
   },
   {
     id: "governed-commit-agent",
     title: "Governed Commit for Code Agents (TS)",
-    description: "Agent only commits the exact byte-level delta you approved — demo with Codex/Claude Code.",
-    longDescription: "After fixing the three bugs (removal handling, push verification, git filter diffs), published as a focused tool: 'the agent only commits the delta you approved, byte by byte.' Hot topic. CI gate ensures commit logic stays clean.",
+    description: "O agente commita apenas o delta de nível de byte que você aprovou — implementação de referência para agentes de código.",
+    longDescription: "Após corrigir os três bugs (remoção, verificação de push, diffs de git filter), publicado como ferramenta focada: 'o agente commita apenas o delta aprovado, byte a byte.' Tema atual. Quality gate de CI mantém a lógica de commit limpa.",
     tech: ["TypeScript", "Node.js", "simple-git", "Vercel AI SDK"],
     marketTools: ["Vercel AI SDK", "simple-git", "GitHub CLI", "pre-commit hooks"],
     codeUrl: "https://github.com/and2carvalho/governed-commit-agent",
-    status: "demo-ready",
+    status: "reference",
     category: "governed-commit",
   },
   {
     id: "transparency-protocol",
     title: "Transparency Protocol & Inclusion Verifier (Go)",
-    description: "Sigstore-style transparency log with inclusion proofs — parity stories: 327 envelopes diverged due to HTML escaping, random map ordering.",
-    longDescription: "The `protocol` package with inclusion verifier. Parity stories (327 divergent envelopes due to HTML escaping, random map ordering) are great for interviews. Key fix: server-registered keys before publishing. Go 1.22+ canonical JSON for cross-language parity.",
+    description: "Log de transparência estilo Sigstore com provas de inclusão — história de paridade: 327 envelopes divergiram por escape de HTML e ordenação aleatória de mapas.",
+    longDescription: "Pacote `protocol` com verificador de inclusão. História de paridade (327 envelopes divergentes por escape de HTML e ordenação aleatória de mapas), excelente para entrevistas. Correção-chave: chaves registradas no servidor antes de publicar. JSON canônico Go 1.22+ para paridade entre linguagens.",
     tech: ["Go", "Ed25519", "Merkle trees", "Sigstore concepts"],
     marketTools: ["Sigstore (cosign/rekor/fulcio)", "OpenTelemetry", "Rekor transparency log"],
     codeUrl: "https://github.com/and2carvalho/transparency-protocol",
-    status: "demo-ready",
+    status: "reference",
     category: "transparency",
   },
   {
     id: "agent-room-demo",
-    title: "Agent Room — Multi-Agent Comm Demo (Go/TS)",
-    description: "Claude Code + Codex in side-by-side terminals talking in the room, loop protection retaining ping-pong.",
-    longDescription: "Demonstration (not full integration): two agents in a room, you speak privately with one, loop protection blocks ping-pong. Shows the differential without exposing code.",
+    title: "Agent Room — Multi-Agent Comm (Go/TS)",
+    description: "Comunicação multi-agente em sala — dois agentes conversam, canais privados humano↔agente, proteção contra loop bloqueia ping-pong.",
+    longDescription: "Implementação de referência: dois agentes em uma sala, você fala privadamente com cada um, proteção contra loop bloqueia ping-pong. Mostra o diferencial sem expor o código-base.",
     tech: ["Go", "TypeScript", "WebSocket", "Ed25519", "PTY"],
     marketTools: ["LangGraph multi-agent", "Mastra agents", "Agno teams", "AutoGen", "WebSocket/Relay"],
     codeUrl: "https://github.com/and2carvalho/agent-room-demo",
-    status: "demo-ready",
+    status: "reference",
     category: "agent-room",
   },
 ];

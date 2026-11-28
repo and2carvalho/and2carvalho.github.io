@@ -7,7 +7,7 @@ pagetitle: Andre C.A. de Carvalho — AI / LLM Engineer
 # Andre C.A. de Carvalho
 
 ::: {.subhead-title}
-AI / LLM Engineer · Agent systems · RAG · Evaluation
+Software Engineer — AI/LLM & Full-Stack · Agent systems · RAG
 :::
 
 ::: {.contact}
@@ -19,7 +19,7 @@ Uberlândia, MG, Brazil · Open to remote, hybrid, or on-site<br />
 ## Summary
 
 ::: {.summary}
-AI/LLM Engineer with 7+ years of production software delivery. I build reliable LLM systems in production: RAG, agents, evaluation, and observability. M.Sc. student in Computer Science at UFU. Author of DOI-registered research on context engineering and systems observability. Hands-on experience with RAG, agent systems, evaluation of LLM-based systems, alongside a Vision LLM–backed OCR pipeline that raised accuracy from 28% to 75% on 1,138 real documents, hybrid RAG with LlamaIndex/pgvector evaluated with RAGAS/Langfuse, multi-tenant authorization with Cedar/OpenFGA, and LLM observability with OpenTelemetry/Langfuse. **Research-to-production bridge**: published (D, δ) signature (DOI) → CI quality gate → protected demonstration repos.
+Software engineer with 7+ years of production software delivery. I build reliable LLM/AI systems **on a production-engineering foundation**: RAG, agents, evaluation, and observability. AI and full-stack are the same proposition: reliable infrastructure makes AI viable in product. M.Sc. student in Computer Science at UFU. Author of DOI-registered research on context engineering and systems observability. Hands-on experience: Vision LLM–backed OCR pipeline (28% → 75% on 1,138 real documents), hybrid RAG with LlamaIndex/pgvector evaluated with RAGAS/Langfuse, multi-tenant authorization with Cedar/OpenFGA, and LLM observability with OpenTelemetry/Langfuse. Four reference implementations ready for demonstration.
 :::
 
 ## Skills
@@ -124,15 +124,13 @@ Stack: React · React Native · Node.js · Express · PostgreSQL · Microservice
 
 ::: {.role}
 ::: {.rolehead}
-[**Freelance Consultant — Data & Business Systems (Bridge: Admin → Engineering)** · Upwork]{.role-title}
+[**Freelance Consultant — Data & Business Systems** · Upwork]{.role-title}
 [2016 – 2019]{.role-period}
 :::
 
-- **Pivot point**: leveraged Administration background to deliver data/BI solutions, then automated them with code — the bridge into full-time software engineering.
-- Built **ETL** pipelines and **Power BI** dashboards for help desk and operations analytics (domain knowledge from Admin).
-- Implemented an **ERP** (Odoo/OpenERP) with custom business workflows and automations (process modeling → code).
-- Automated data models with **SQL** and **Python** for executive dashboards (analytics → engineering).
-- This period solidified the shift from business analysis to building production data systems.
+- Business-domain expertise in Administration applied to data/BI: **ETL** pipelines, **Power BI** dashboards, and data-model automation with **SQL** and **Python**.
+- **ERP** (Odoo/OpenERP) implementation with custom business workflows and automations — process modeling turned into code.
+- Transition from business analysis to building production data systems, focused on help desk and operations.
 :::
 
 ## Education & Research
@@ -154,9 +152,9 @@ Stack: TypeScript · Python · Vercel AI SDK · LangGraph · LangSmith · LangCh
 :::
 :::
 
-## Featured Projects (Demo)
+## Featured Projects (Reference)
 
-Four featured demo projects — each built with production-grade market tools and protected by CI quality gates. Research-to-production bridge: (D, δ) DOI → CI quality gate.
+Four reference implementations — each built with production-grade market tools and protected by CI quality gates.
 
 ::: {.role}
 ::: {.rolehead}
@@ -170,7 +168,7 @@ Execution reconciliation pattern that blocks prompt injection by design — alte
 [**Governed Commit Agent** · TypeScript/simple-git]{.role-title}
 [github.com/and2carvalho/governed-commit-agent](https://github.com/and2carvalho/governed-commit-agent)
 :::
-"The agent only commits the delta you approved, byte by byte." Human reviews diff + message before commit; byte-level reconciliation proves match. CI quality gate.
+The agent only commits the delta you approved, byte by byte. Human reviews diff + message before commit; byte-level reconciliation proves match. CI quality gate.
 
 ::: {.role}
 ::: {.rolehead}
@@ -181,10 +179,10 @@ Sigstore-style transparency log with inclusion proofs. Parity story: 327 envelop
 
 ::: {.role}
 ::: {.rolehead}
-[**Agent Room Demo** · Go/TypeScript/WebSocket]{.role-title}
+[**Agent Room** · Go/TypeScript/WebSocket]{.role-title}
 [github.com/and2carvalho/agent-room-demo](https://github.com/and2carvalho/agent-room-demo)
 :::
-Multi-agent comm demo: Claude Code + Codex in side-by-side terminals, private human↔agent channels, loop protection blocks ping-pong.
+Reference multi-agent implementation: two agents converse, private human↔agent channels, loop protection blocks ping-pong.
 
 ::: {.role}
 ::: {.rolehead}

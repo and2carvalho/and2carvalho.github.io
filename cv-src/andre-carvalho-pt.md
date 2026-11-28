@@ -7,7 +7,7 @@ pagetitle: André C.A. de Carvalho — Engenheiro de IA / LLMs
 # André C.A. de Carvalho
 
 ::: {.subhead-title}
-Engenheiro de IA / LLMs · Sistemas de agentes · RAG · Avaliação
+Engenheiro de Software — IA/LLM & Full-Stack · Sistemas de agentes · RAG
 :::
 
 ::: {.contact}
@@ -19,7 +19,7 @@ Uberlândia, MG, Brasil · Remoto, híbrido ou presencial<br />
 ## Resumo
 
 ::: {.summary}
-Engenheiro de software com 7+ anos em produção. Construo sistemas de IA confiáveis em produção: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada inclui: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade de LLM com OpenTelemetry/Langfuse. Quatro vitrines técnicas prontas para demonstração.
+Engenheiro de software com 7+ anos em produção. Construo sistemas de IA/LLM confiáveis **sobre uma base de engenharia de produção**: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. IA e full-stack são a mesma proposta: infra confiável torna a IA viável em produto. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade de LLM com OpenTelemetry/Langfuse. Quatro implementações de referência prontas para demonstração.
 :::
 
 ## Competências
@@ -124,15 +124,13 @@ Stack: React · React Native · Node.js · Express · PostgreSQL · Microsservi�
 
 ::: {.role}
 ::: {.rolehead}
-[**Consultor Freelance — Dados & Sistemas de Gestão (Ponte: Admin → Engenharia)** · Upwork]{.role-title}
+[**Consultor Freelance — Dados & Sistemas de Gestão** · Upwork]{.role-title}
 [2016 – 2019]{.role-period}
 :::
 
-- **Ponto de virada**: usei o background em Administração para entregar soluções de dados/BI e depois as automatizei com código — a ponte para engenharia de software full-time.
-- Construí pipelines de **ETL** e dashboards **Power BI** para analytics de help desk e operação (conhecimento de domínio da Administração).
-- Implementei um **ERP** (Odoo/OpenERP) com workflows de negócio e automações (modelagem de processos → código).
-- Automatizei modelos de dados com **SQL** e **Python** para dashboards executivos (analytics → engenharia).
-- Esse período consolidou a transição de análise de negócios para construção de sistemas de dados em produção.
+- Domínio de negócio em Administração aplicado a dados/BI: pipelines **ETL**, dashboards **Power BI** e automação de modelos de dados com **SQL** e **Python**.
+- Implementação de **ERP** (Odoo/OpenERP) com workflows de negócio e automações — modelagem de processo virando código.
+- Transição de análise de negócios para construção de sistemas de dados em produção, com foco em help desk e operações.
 :::
 
 ## Formação acadêmica e pesquisa
@@ -156,35 +154,35 @@ Stack: TypeScript · Python · Vercel AI SDK · LangGraph · LangSmith · LangCh
 
 ## Projetos em Destaque (Vitrines)
 
-Quatro vitrines demonstráveis — cada uma construída com ferramentas de mercado prontas para produção e protegidas por quality gates de CI. Ponte pesquisa-produção: (D, δ) DOI → quality gate de CI.
+Quatro implementações de referência — cada uma construída com ferramentas de mercado prontas para produção e protegidas por quality gates de CI.
 
 ::: {.role}
 ::: {.rolehead}
 [**Authority by Selection** · TypeScript/Vercel AI SDK]{.role-title}
 [github.com/and2carvalho/authority-by-selection](https://github.com/and2carvalho/authority-by-selection)
 :::
-Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa a tool calling padrão e CaMeL. Quality gate CI.
+Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa ao tool calling padrão e ao CaMeL. Quality gate de CI.
 
 ::: {.role}
 ::: {.rolehead}
 [**Governed Commit Agent** · TypeScript/simple-git]{.role-title}
 [github.com/and2carvalho/governed-commit-agent](https://github.com/and2carvalho/governed-commit-agent)
 :::
-"O agente só commita o delta que você aprovou, byte a byte." Humano revisa diff + mensagem antes do commit; reconciliação byte-a-byte prova correspondência. Quality gate CI.
+O agente commita apenas o delta aprovado, byte a byte. Humano revisa diff + mensagem antes do commit; reconciliação byte-a-byte prova correspondência. Quality gate de CI.
 
 ::: {.role}
 ::: {.rolehead}
 [**Transparency Protocol** · Go/Ed25519/Merkle]{.role-title}
 [github.com/and2carvalho/transparency-protocol](https://github.com/and2carvalho/transparency-protocol)
 :::
-Log de transparência estilo Sigstore com provas de inclusão. História de paridade: 327 envelopes divergiram por HTML escaping + ordenação aleatória de mapas; corrigido com JSON canônico.
+Log de transparência estilo Sigstore com provas de inclusão. História de paridade: 327 envelopes divergiram por escape de HTML + ordenação aleatória de mapas; corrigido com JSON canônico.
 
 ::: {.role}
 ::: {.rolehead}
-[**Agent Room Demo** · Go/TypeScript/WebSocket]{.role-title}
+[**Agent Room** · Go/TypeScript/WebSocket]{.role-title}
 [github.com/and2carvalho/agent-room-demo](https://github.com/and2carvalho/agent-room-demo)
 :::
-Demo multi-agente: Claude Code + Codex em terminais lado a lado, canais privados humano↔agente, proteção contra loop bloqueia ping-pong.
+Implementação de referência multi-agente: dois agentes conversam, canais privados humano↔agente, proteção contra loop bloqueia ping-pong.
 
 ::: {.role}
 ::: {.rolehead}
