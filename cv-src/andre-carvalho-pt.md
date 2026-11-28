@@ -68,10 +68,9 @@ Engenheiro de software com 7+ anos em produção. Construo sistemas de IA/LLM co
 Plataforma SaaS multi-tenant de fidelidade e comércio digital para shoppings e varejo
 :::
 
-- Entreguei do zero o microsserviço **Showcase** (vitrines digitais com QR codes, pricing policies e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.
+- Entreguei do zero o microsserviço **Showcase** (vitrines digitais com políticas de preços e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.
 - Liderei a iniciativa **app-whitelabel** no monorepo de microsserviços Go (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), habilitando configuração multi-tier de apps mobile por tenant.
-- Desenvolvi os apps **Flutter** white-label para consumidor e parceiros — loyalty, campanhas, integração Eventim, login biométrico e design system unificado.
-- Construí serviço de **OCR para NF-e/NFC-e** em Python/gRPC usando **cascata de modelos**: QR code → **Tesseract** → **PaddleOCR** → **Vision LLM (GPT-4o/Claude 3.5 Sonnet via API)**; elevei acurácia de **28% para 75%** em 1.138 imagens reais; deploy em **Docker + Kubernetes** com **vLLM/Ollama** para inferência local.
+- Desenvolvi os apps **Flutter** white-label para consumidor e parceiros — loyalty, campanhas, integração Eventim, login biométrico e design system unificado.- Construí serviço de **OCR para NF-e/NFC-e** em Python/gRPC usando **cascata de modelos**: QR code → **Tesseract** → **PaddleOCR** → **Vision LLM (GPT-4o/Claude 3.5 Sonnet via API)**; elevei acurácia de **28% para 75%** em 1.138 imagens reais; deploy em **Docker + Kubernetes** com **vLLM/Ollama** para inferência local.
 - Implementei **RAG híbrido** com **LlamaIndex + pgvector** para enriquecimento de catálogo de produtos a partir de notas fiscais; avaliação contínua com **RAGAS + Langfuse**.
 - Projetei **sistema de autorização multi-tenant** com **Cedar/OpenFGA** para controle de acesso granular a vitrines, campanhas e dados de sellers; políticas versionadas e auditáveis.
 - Configurei **observabilidade de LLM** com **OpenTelemetry → Langfuse**: traces de chamadas, custos, latência, qualidade de resposta; alertas em degradação de métricas RAG.

@@ -54,17 +54,19 @@ export const site = {
   brand: "and2carvalho",
   name: "Andre C.A. de Carvalho",
   role: "Engenheiro de Software — IA/LLM & Full-Stack · Sistemas de agentes · RAG",
-  location: "Uberlândia, MG, Brasil · Disponível para trabalho remoto global",
+  eyebrow:
+    "Vagas alvo: Engenheiro de IA/LLM (agentes, RAG, avaliação) · Software Engineer Full-Stack — duas trilhas, mesma entrega: IA viável em produto sobre engenharia de produção",
+  location: "Uberlândia, MG, Brasil",
   valueProp:
-    "Engenheiro de software com 7+ anos em produtos de produção. Construo sistemas de IA/LLM confiáveis **sobre uma base de engenharia de produção**: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. IA e full-stack são a mesma proposta: infra confiável torna a IA viável em produto. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas.",
+    "Engenheiro de software com 7+ anos em produção. Construo sistemas de IA/LLM confiáveis **sobre uma base de engenharia de produção**: aplicações LLM, RAG, agentes, avaliação contínua e automação — usando Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes. IA e full-stack são a mesma proposta: **infra confiável torna a IA viável em produto**. **Ponte pesquisa-produção**: assinatura (D, δ) publicada (DOI) → quality gate de CI → vitrines protegidas.",
   summary:
-    "Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade LLM com OpenTelemetry/Langfuse. Quatro implementações de referência prontas para demonstração.",
+    "Engenheiro de software com 7+ anos em produção. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade LLM com OpenTelemetry/Langfuse. Quatro implementações de referência prontas para demonstração.",
   links: {
     github: "https://github.com/and2carvalho",
     linkedin: "https://linkedin.com/in/and2carvalho",
     email: "and2carvalho@gmail.com",
-    cvPt: "/cv/andre-carvalho-desenvolvedor.pdf",
-    cvEn: "/cv/andre-carvalho-developer.pdf",
+    cvPt: "/cv/andre-carvalho-engenheiro-ia.pdf",
+    cvEn: "/cv/andre-carvalho-ia-llm-engineer.pdf",
   },
   metrics: [
     { label: "Engenharia em produção", value: "7+ anos" },
@@ -78,7 +80,7 @@ export const site = {
     { label: "Avaliação & Observabilidade de IA", detail: "RAGAS · DeepEval · LangSmith · OpenTelemetry · Phoenix" },
   ] satisfies ProofPill[],
   atAGlance: [
-    { title: "Posicionamento", detail: "Engenheiro de Software — IA/LLM & Full-Stack: infra de produção confiável torna a IA viável em produto (7+ anos)." },
+    { title: "Posicionamento", detail: "Engenheiro de Software — IA/LLM & Full-Stack: duas trilhas, mesma entrega. Infra de produção confiável torna a IA viável em produto (7+ anos)." },
     { title: "Pesquisa atual", detail: "Mestrado em Ciência da Computação na UFU: sistemas de IA, observabilidade e avaliação de agentes." },
     { title: "Autor publicado", detail: "Livro-texto DOI sobre engenharia de contexto para agentes de IA (RAG, memória, autoridade, orquestração)." },
     { title: "Entrega comprovada", detail: "OCR híbrido Vision LLM: 28% → 75% em 1.138 imagens reais; RAG + avaliação contínua em produção." },
@@ -213,25 +215,24 @@ export const languages: Language[] = [
 export const skillGroups: SkillGroup[] = [
   {
     title: "IA, LLMs & Agentes",
-    tags: ["Sistemas de agentes", "RAG", "Avaliação de LLMs", "Engenharia de contexto", "MCP", "Vision LLM via API", "Ollama",
-      "Vercel AI SDK", "LangChain", "LangGraph", "LangSmith", "Langfuse",
-      "LlamaIndex", "RAGAS", "DeepEval", "OpenTelemetry"],
+    tags: ["Sistemas de agentes", "RAG", "Engenharia de contexto", "Avaliação de LLMs", "Vercel AI SDK", "LangGraph", "LlamaIndex",
+      "LangChain", "LangSmith", "Langfuse", "RAGAS", "DeepEval", "MCP", "Vision LLM via API", "Ollama", "OpenTelemetry"],
   },
   {
     title: "Backend & Infra de IA",
-    tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS JetStream", "Microsserviços", "Outbox Pattern", "KrakenD",
+    tags: ["Go", "Python", "gRPC", "NATS JetStream", "Microsserviços", "Outbox Pattern", "KrakenD",
       "Docker", "Kubernetes", "vLLM", "Ollama",
-      "Redis", "PostgreSQL (pgvector)", "Qdrant"],
+      "Redis", "PostgreSQL (pgvector)", "Qdrant", "Node.js", "REST"],
   },
   {
     title: "Frontend & Mobile",
-    tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Flutter", "React Native", "Expo",
-      "Vercel AI SDK (useChat, useCompletion)"],
+    tags: ["React", "Next.js", "TypeScript", "Flutter", "React Native", "Expo",
+      "React Query", "Zustand", "Vercel AI SDK (useChat, useCompletion)"],
   },
   {
     title: "Dados & Infra",
-    tags: ["PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI",
-      "pgvector", "Qdrant"],
+    tags: ["PostgreSQL", "pgvector", "Qdrant", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes",
+      "ETL/SQL", "Power BI"],
   },
   {
     title: "Auth, Governança & Segurança",
@@ -244,8 +245,8 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Qualidade & Avaliação",
-    tags: ["Jest", "Vitest", "Playwright", "CI/CD",
-      "RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse"],
+    tags: ["RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse",
+      "Jest", "Vitest", "Playwright", "CI/CD"],
   },
 ];
 
@@ -253,12 +254,11 @@ export type ShowcaseProject = {
   id: string;
   title: string;
   description: string;
+  descriptionEn?: string;
   longDescription: string;
   tech: string[];
   marketTools: string[];
   codeUrl?: string;
-  demoUrl?: string;
-  videoUrl?: string;
   status: "live" | "reference" | "in-progress";
   category: "authority" | "governed-commit" | "transparency" | "agent-room";
 };
@@ -268,6 +268,7 @@ export const showcaseProjects: ShowcaseProject[] = [
     id: "authority-by-selection",
     title: "Authority by Selection (TS)",
     description: "Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa ao tool calling padrão e ao CaMeL.",
+    descriptionEn: "Execution reconciliation pattern that blocks prompt injection by design — alternative to standard tool calling and CaMeL.",
     longDescription: "Extrai o primitive `executionReconcile`. Compara contra tool calling padrão e a abordagem CaMeL. Inclui um ataque de prompt injection demonstrado que o design bloqueia. Construído com Vercel AI SDK + TypeScript. Quality gate de CI impede regressões de complexidade/duplicação.",
     tech: ["TypeScript", "Vercel AI SDK", "Zod", "Vitest"],
     marketTools: ["Vercel AI SDK (tool calling)", "Zod (schema validation)", "Prompt injection defenses"],
@@ -279,6 +280,7 @@ export const showcaseProjects: ShowcaseProject[] = [
     id: "governed-commit-agent",
     title: "Governed Commit for Code Agents (TS)",
     description: "O agente commita apenas o delta de nível de byte que você aprovou — implementação de referência para agentes de código.",
+    descriptionEn: "The agent commits only the byte-level delta you approved — reference implementation for code agents.",
     longDescription: "Após corrigir os três bugs (remoção, verificação de push, diffs de git filter), publicado como ferramenta focada: 'o agente commita apenas o delta aprovado, byte a byte.' Tema atual. Quality gate de CI mantém a lógica de commit limpa.",
     tech: ["TypeScript", "Node.js", "simple-git", "Vercel AI SDK"],
     marketTools: ["Vercel AI SDK", "simple-git", "GitHub CLI", "pre-commit hooks"],
@@ -290,6 +292,7 @@ export const showcaseProjects: ShowcaseProject[] = [
     id: "transparency-protocol",
     title: "Transparency Protocol & Inclusion Verifier (Go)",
     description: "Log de transparência estilo Sigstore com provas de inclusão — história de paridade: 327 envelopes divergiram por escape de HTML e ordenação aleatória de mapas.",
+    descriptionEn: "Sigstore-style transparency log with inclusion proofs — parity story: 327 envelopes diverged due to HTML escaping and random map ordering.",
     longDescription: "Pacote `protocol` com verificador de inclusão. História de paridade (327 envelopes divergentes por escape de HTML e ordenação aleatória de mapas), excelente para entrevistas. Correção-chave: chaves registradas no servidor antes de publicar. JSON canônico Go 1.22+ para paridade entre linguagens.",
     tech: ["Go", "Ed25519", "Merkle trees", "Sigstore concepts"],
     marketTools: ["Sigstore (cosign/rekor/fulcio)", "OpenTelemetry", "Rekor transparency log"],
@@ -301,6 +304,7 @@ export const showcaseProjects: ShowcaseProject[] = [
     id: "agent-room-demo",
     title: "Agent Room — Multi-Agent Comm (Go/TS)",
     description: "Comunicação multi-agente em sala — dois agentes conversam, canais privados humano↔agente, proteção contra loop bloqueia ping-pong.",
+    descriptionEn: "Multi-agent room communication — two agents converse, private human↔agent channels, loop protection blocks ping-pong.",
     longDescription: "Implementação de referência: dois agentes em uma sala, você fala privadamente com cada um, proteção contra loop bloqueia ping-pong. Mostra o diferencial sem expor o código-base.",
     tech: ["Go", "TypeScript", "WebSocket", "Ed25519", "PTY"],
     marketTools: ["LangGraph multi-agent", "Mastra agents", "Agno teams", "AutoGen", "WebSocket/Relay"],

@@ -67,14 +67,15 @@ type PortfolioData = {
 const sharedLinks = ptSite.links;
 
 const enData: PortfolioData = {
-  eyebrow: "SOFTWARE ENGINEERING · AI/LLM & FULL-STACK · RELIABLE SYSTEMS",
+  eyebrow: "Target roles: AI/LLM Engineer (agents, RAG, evaluation) · Software Engineer Full-Stack — two tracks, same delivery: AI made viable in product on production engineering",
   heroName: "André Carvalho",
   site: {
     ...ptSite,
+    eyebrow: "Target roles: AI/LLM Engineer (agents, RAG, evaluation) · Software Engineer Full-Stack — two tracks, same delivery: AI made viable in product on production engineering",
     role: "Software Engineer — AI/LLM & Full-Stack · Agent systems · RAG",
-    location: "Uberlândia, Brazil · Available for global remote work",
+    location: "Uberlândia, Brazil",
     valueProp:
-      "Software engineer with 7+ years of production delivery. I build reliable LLM/AI systems **on a production-engineering foundation**: applications, RAG, agents, evaluation, and automation — using Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, and Kubernetes. AI and full-stack are the same proposition: reliable infrastructure makes AI viable in product. **Research-to-production bridge**: published (D, δ) signature (DOI) → CI quality gate → protected reference implementations.",
+      "Software engineer with 7+ years of production delivery. I build reliable LLM/AI systems **on a production-engineering foundation**: applications, RAG, agents, evaluation, and automation — using Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, and Kubernetes. AI and full-stack are the same proposition: **reliable infrastructure makes AI viable in product**. **Research-to-production bridge**: published (D, δ) signature (DOI) → CI quality gate → protected reference implementations.",
     summary:
       "M.Sc. student in Computer Science at UFU and author of DOI-registered research on context engineering and systems observability. Applied experience: Vision LLM OCR pipeline (28% → 75% on 1,138 real images), hybrid RAG with LlamaIndex/pgvector evaluated with RAGAS/Langfuse, multi-tenant authorization with Cedar/OpenFGA, and LLM observability with OpenTelemetry/Langfuse. Four reference implementations ready for demonstration.",
   },
@@ -89,7 +90,7 @@ const enData: PortfolioData = {
     { label: "Reproducible research", detail: "TypeScript · Python · preregistration · CI · DOI" },
   ],
   atAGlance: [
-    { title: "Positioning", detail: "Software Engineer — AI/LLM & Full-Stack: production-grade infrastructure makes AI viable in product (7+ years)." },
+    { title: "Positioning", detail: "Software Engineer — AI/LLM & Full-Stack: two tracks, same delivery. Production-grade infrastructure makes AI viable in product (7+ years)." },
     { title: "Current research", detail: "M.Sc. in Computer Science at UFU — AI systems, observability, and agent evaluation." },
     { title: "Published author", detail: "DOI-registered university textbook on context engineering for AI agents." },
     { title: "Proven delivery", detail: "Hybrid Vision LLM OCR: 28% → 75% on 1,138 real images; RAG + continuous evaluation in production." },
@@ -123,11 +124,15 @@ const enData: PortfolioData = {
       role: "Full-Stack Engineer",
       company: "Beezoo Labs — Multi-tenant loyalty and digital-commerce SaaS for malls and retail",
       highlights: [
-        "Built the Showcase microservice and mobile-first frontend end to end: protobuf contract, Go service, admin panel, and public app.",
-        "Led a Go microservices initiative for multi-tier white-label mobile-app configuration, using gRPC, NATS JetStream, PostgreSQL, the Outbox Pattern, and KrakenD.",
-        "Built a Python/gRPC OCR service for Brazilian tax receipts, chaining QR, Tesseract, PaddleOCR, and a Vision LLM API. It raised accuracy from 28% to 75% on 1,138 real images and ran on Docker and Kubernetes.",
+        "Delivered the Showcase microservice from scratch (digital storefronts with QR codes, pricing policies, and catalog enrichment via NATS events) and its mobile-first frontend — end-to-end feature: .proto → Go service → admin panel → public app.",
+        "Led the app-whitelabel initiative in the Go microservices monorepo (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), enabling multi-tier mobile app configuration per tenant.",
+        "Developed white-label Flutter apps for consumers and partners — loyalty, campaigns, Eventim integration, biometric login, and a unified design system.",
+        "Solo-built an OCR service for Brazilian tax receipts (NF-e/NFC-e) in Python/gRPC, chaining QR → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); raised accuracy from 28% to 75% on 1,138 real images; deployed on Docker + Kubernetes with vLLM/Ollama for local inference.",
+        "Implemented hybrid RAG with LlamaIndex + pgvector for product catalog enrichment from invoices; continuous evaluation with RAGAS + Langfuse.",
+        "Designed multi-tenant authorization system with Cedar/OpenFGA for granular access control to storefronts, campaigns, and seller data; versioned, auditable policies.",
+        "Configured LLM observability with OpenTelemetry → Langfuse: traces of calls, costs, latency, response quality; alerts on RAG metric degradation.",
       ],
-      tech: ["Go", "Python", "TypeScript", "Dart", "gRPC", "NATS", "PostgreSQL", "Next.js", "React", "Flutter", "Docker", "Kubernetes"],
+      tech: ["Go", "Python", "TypeScript", "Dart", "gRPC", "NATS", "PostgreSQL", "Next.js", "React", "Flutter", "Docker", "Kubernetes", "Vercel AI SDK", "LangChain", "LlamaIndex", "pgvector", "Qdrant", "Cedar", "OpenFGA", "Langfuse", "RAGAS", "OpenTelemetry", "vLLM", "Ollama", "Tesseract", "PaddleOCR"],
     },
     {
       date: "May 2022 – Dec 2024",
@@ -187,13 +192,13 @@ const enData: PortfolioData = {
     { language: "English", level: "C2 Proficient — EF SET certificate", link: { label: "cert.efset.org/en/Eukv37", href: "https://cert.efset.org/en/Eukv37" } },
   ],
   skillGroups: [
-    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "LLM evaluation", "Context engineering", "MCP", "Vision LLM API", "Ollama", "Vercel AI SDK", "LangChain", "LangGraph", "LangSmith", "Langfuse", "LlamaIndex", "RAGAS", "DeepEval", "OpenTelemetry"] },
-    { title: "Backend & AI Infrastructure", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD", "Docker", "Kubernetes", "vLLM", "Ollama", "Redis", "PostgreSQL (pgvector)", "Qdrant"] },
-    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Storybook", "Flutter", "React Native", "Expo", "Vercel AI SDK (useChat, useCompletion)"] },
-    { title: "Data & Infrastructure", tags: ["PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI", "pgvector", "Qdrant"] },
+    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "Context engineering", "LLM evaluation", "Vercel AI SDK", "LangGraph", "LlamaIndex", "LangChain", "LangSmith", "Langfuse", "RAGAS", "DeepEval", "MCP", "Vision LLM API", "Ollama", "OpenTelemetry"] },
+    { title: "Backend & AI Infrastructure", tags: ["Go", "Python", "gRPC", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD", "Docker", "Kubernetes", "vLLM", "Ollama", "Redis", "PostgreSQL (pgvector)", "Qdrant", "Node.js", "REST"] },
+    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "Flutter", "React Native", "Expo", "React Query", "Zustand", "Storybook", "Vercel AI SDK (useChat, useCompletion)"] },
+    { title: "Data & Infrastructure", tags: ["PostgreSQL", "pgvector", "Qdrant", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI"] },
     { title: "Auth, Governance & Security", tags: ["Cedar (AWS)", "OpenFGA", "Sigstore (cosign/rekor)"] },
     { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim", "GitHub Apps", "GitLab API"] },
-    { title: "Quality & Evaluation", tags: ["Jest", "Vitest", "Playwright", "CI/CD", "RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse"] },
+    { title: "Quality & Evaluation", tags: ["RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse", "Jest", "Vitest", "Playwright", "CI/CD"] },
   ],
   showcaseProjects,
   nav: { research: "Research", experience: "Experience", skills: "Skills", contact: "Contact", showcase: "Showcase" },
@@ -211,7 +216,7 @@ const enData: PortfolioData = {
     skillsTitle: "Skills",
     skillsIntro: "Technologies and engineering practices I use to build products.",
     contactTitle: "Contact",
-    contactIntro: "Open to global remote opportunities, collaboration, and conversations about AI systems engineering.",
+    contactIntro: "Open to collaboration and conversations about AI systems engineering.",
     contactAction: "Contact",
     researchAction: "Explore research",
     cvPt: "CV (PT)",
@@ -226,7 +231,7 @@ const enData: PortfolioData = {
 };
 
 const ptData: PortfolioData = {
-  eyebrow: "ENGENHARIA DE IA · PESQUISA APLICADA · SISTEMAS CONFIÁVEIS",
+  eyebrow: "Vagas alvo: Engenheiro de IA/LLM (agentes, RAG, avaliação) · Software Engineer Full-Stack — duas trilhas, mesma entrega: IA viável em produto sobre engenharia de produção",
   heroName: "André Carvalho",
   site: ptSite,
   metrics: ptSite.metrics,
@@ -253,7 +258,7 @@ const ptData: PortfolioData = {
     skillsTitle: "Competências",
     skillsIntro: "Tecnologias e práticas de engenharia com as quais construo produtos.",
     contactTitle: "Contato",
-    contactIntro: "Aberto a oportunidades remotas globais, colaboração e conversas sobre engenharia de sistemas de IA.",
+    contactIntro: "Aberto a colaboração e conversas sobre engenharia de sistemas de IA.",
     contactAction: "Contato",
     researchAction: "Explorar pesquisa",
     cvPt: "Baixar CV (PT)",
@@ -370,7 +375,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
                 <article key={project.id} className="showcase-card">
                   <div className="showcase-category">{project.category}</div>
                   <h3>{project.title}</h3>
-                  <p>{project.description}</p>
+                  <p>{locale === "en" && project.descriptionEn ? project.descriptionEn : project.description}</p>
                   <div className="showcase-tech">
                     {project.tech.map((t) => <span key={t} className="tech-tag">{t}</span>)}
                   </div>
@@ -380,8 +385,6 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
                   </div>
                   <div className="showcase-links">
                     {project.codeUrl && <a href={project.codeUrl} target="_blank" rel="noreferrer">Code</a>}
-                    {project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer">Demo</a>}
-                    {project.videoUrl && <a href={project.videoUrl} target="_blank" rel="noreferrer">Video</a>}
                   </div>
                 </article>
               ))}
