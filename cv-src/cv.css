@@ -172,3 +172,7 @@ h2 {
 .skills a {
   color: var(--accent);
 }
+
+.pagebreak { break-before: page; }
+
+.role a { white-space: nowrap; }

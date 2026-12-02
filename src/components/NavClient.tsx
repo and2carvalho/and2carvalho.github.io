@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ThemeClient } from "@/components/ThemeClient";
 
-type NavItem = { id: "research" | "experience" | "skills" | "contact"; label: string; href: string; hideOnMobile?: boolean };
+type NavItem = { id: "showcase" | "research" | "experience" | "skills" | "contact"; label: string; href: string; hideOnMobile?: boolean };
 type Labels = Record<NavItem["id"], string>;
 
 export function NavClient({
@@ -22,6 +22,7 @@ export function NavClient({
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string>("");
   const navItems: NavItem[] = [
+    { id: "showcase", label: labels.showcase, href: "#showcase" },
     { id: "research", label: labels.research, href: "#research" },
     { id: "experience", label: labels.experience, href: "#experience", hideOnMobile: true },
     { id: "skills", label: labels.skills, href: "#skills", hideOnMobile: true },

@@ -1,5 +1,6 @@
 import { LocaleClient } from "@/components/LocaleClient";
 import { NavClient } from "@/components/NavClient";
+import { PersonalSection } from "@/components/PersonalSection";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 import {
   education as ptEducation,
@@ -14,6 +15,7 @@ import {
   type Experience,
   type Language,
   type Metric,
+  type PersonalItem,
   type ProofPill,
   type Publication,
   type ShowcaseProject,
@@ -35,6 +37,7 @@ type PortfolioData = {
   languages: Language[];
   skillGroups: SkillGroup[];
   showcaseProjects: ShowcaseProject[];
+  personal: PersonalItem[];
   nav: { research: string; experience: string; skills: string; contact: string; showcase: string };
   copy: {
     researchKicker: string;
@@ -67,35 +70,16 @@ type PortfolioData = {
 const sharedLinks = ptSite.links;
 
 const enData: PortfolioData = {
-  eyebrow: "Software engineer with 7+ years. AI/LLM and full-stack in one track: the engineering layer that makes AI viable in product.",
+  eyebrow: "Software, people and good ideas.",
   heroName: "André Carvalho",
-  site: {
-    ...ptSite,
-    eyebrow: "Software engineer with 7+ years. AI/LLM and full-stack in one track: the engineering layer that makes AI viable in product.",
-    role: "Software Engineer — AI/LLM & Full-Stack · Agent systems · RAG",
-    location: "Uberlândia, Brazil",
-    valueProp:
-      "7+ years of software delivered. I build the engineering layer that makes AI/LLM viable in the product — RAG, agents, evaluation, observability — on top of the full-stack foundation that ships. Stack: Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA, and Kubernetes.",
-    summary:
-      "M.Sc. student in Computer Science at UFU and author of DOI-registered research on context engineering and systems observability. Applied experience: Vision LLM OCR pipeline (28% → 75% on 1,138 real images), hybrid RAG with LlamaIndex/pgvector evaluated with RAGAS/Langfuse, multi-tenant authorization with Cedar/OpenFGA, and LLM observability with OpenTelemetry/Langfuse. Four reference implementations ready for demonstration.",
-  },
+  site: { ...ptSite, role: "Software Engineer · Full-stack & AI Applications", location: "Uberlândia, Brazil", valueProp: "I turn problems into digital products: web and mobile applications, backend services and AI experiments. I enjoy bringing careful engineering, curiosity and collaboration together.", summary: "Software engineer with experience in digital products, integrations and AI applications. Computer Science master's student at UFU." },
   metrics: [
-    { label: "Production engineering", value: "7+ years" },
-    { label: "Vision LLM OCR", value: "28% → 75%" },
-    { label: "DOI publications", value: "2" },
+    { label: "Technology experience", value: "7+ years" },
+    { label: "Focus", value: "Full-stack + AI" },
+    { label: "Education", value: "M.Sc. at UFU" },
   ],
-  proofPills: [
-    { label: "Agents & context", detail: "RAG · budgeted retrieval · governance" },
-    { label: "Production AI", detail: "Vision LLM · Python · gRPC · Kubernetes · full-stack" },
-    { label: "Reproducible research", detail: "TypeScript · Python · preregistration · CI · DOI" },
-  ],
-  atAGlance: [
-    { title: "Positioning", detail: "Software Engineer — AI/LLM & Full-Stack: two tracks, same delivery. Production-grade infrastructure makes AI viable in product (7+ years)." },
-    { title: "Current research", detail: "M.Sc. in Computer Science at UFU — AI systems, observability, and agent evaluation." },
-    { title: "Published author", detail: "DOI-registered university textbook on context engineering for AI agents." },
-    { title: "Proven delivery", detail: "Hybrid Vision LLM OCR: 28% → 75% on 1,138 real images; RAG + continuous evaluation in production." },
-    { title: "Reference implementations", detail: "Authority by Selection, Governed Commit, Transparency Protocol, Agent Room." },
-  ],
+  proofPills: [],
+  atAGlance: [],
   publications: [
     {
       kind: "University textbook · Zenodo · 2026",
@@ -120,19 +104,16 @@ const enData: PortfolioData = {
   ],
   experiences: [
     {
-      date: "Jan 2025 – Present",
+      date: "Jan 2025 – Dec 2026",
       role: "Full-Stack Engineer",
-      company: "Beezoo Labs — Multi-tenant loyalty and digital-commerce SaaS for malls and retail",
+      company: "Beezoo Labs — Loyalty and digital commerce SaaS",
       highlights: [
-        "Solo-built an OCR service for Brazilian tax receipts (NF-e/NFC-e) in Python/gRPC, chaining QR → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); raised accuracy from 28% to 75% on 1,138 real images; deployed on Docker + Kubernetes with vLLM/Ollama for local inference. Open source: github.com/and2carvalho/invoice-ocr.",
-        "Implemented hybrid RAG with LlamaIndex + pgvector for product catalog enrichment from invoices; continuous evaluation with RAGAS + Langfuse.",
-        "Designed multi-tenant authorization system with Cedar/OpenFGA for granular access control to storefronts, campaigns, and seller data; versioned, auditable policies.",
-        "Configured LLM observability with OpenTelemetry → Langfuse: traces of calls, costs, latency, response quality; alerts on RAG metric degradation.",
-        "Delivered the Showcase microservice from scratch (digital storefronts with QR codes, pricing policies, and catalog enrichment via NATS events) and its mobile-first frontend — end-to-end feature: .proto → Go service → admin panel → public app.",
-        "Led the app-whitelabel initiative in the Go microservices monorepo (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), enabling multi-tier mobile app configuration per tenant.",
-        "Developed white-label Flutter apps for consumers and partners — loyalty, campaigns, Eventim integration, biometric login, and a unified design system.",
+        "Digital storefronts: Go service and mobile-first frontend, with pricing policies and event-driven catalog enrichment using NATS.",
+        "White-label Flutter applications for consumers and partners, including campaigns, Eventim integration and biometric authentication.",
+        "Tenant-specific application configuration in a microservices architecture using gRPC, NATS and PostgreSQL.",
+        "Invoice access-key extraction with OCR; a public adaptation is available on GitHub.",
       ],
-      tech: ["Go", "Python", "TypeScript", "Dart", "gRPC", "NATS", "PostgreSQL", "Next.js", "React", "Flutter", "Docker", "Kubernetes", "Vercel AI SDK", "LangChain", "LlamaIndex", "pgvector", "Qdrant", "Cedar", "OpenFGA", "Langfuse", "RAGAS", "OpenTelemetry", "vLLM", "Ollama", "Tesseract", "PaddleOCR"],
+      tech: ["Go", "Python", "gRPC", "NATS", "PostgreSQL", "React", "Flutter", "Docker"],
     },
     {
       date: "May 2022 – Dec 2024",
@@ -192,20 +173,17 @@ const enData: PortfolioData = {
     { language: "English", level: "C2 Proficient — EF SET certificate", link: { label: "cert.efset.org/en/Eukv37", href: "https://cert.efset.org/en/Eukv37" } },
   ],
   skillGroups: [
-    { title: "AI, LLMs & Agents", tags: ["Agent systems", "RAG", "Context engineering", "LLM evaluation", "Vercel AI SDK", "LangGraph", "LlamaIndex", "LangChain", "LangSmith", "Langfuse", "RAGAS", "DeepEval", "MCP", "Vision LLM API", "Ollama", "OpenTelemetry"] },
-    { title: "Backend & AI Infrastructure", tags: ["Go", "Python", "gRPC", "NATS JetStream", "Microservices", "Outbox Pattern", "KrakenD", "Docker", "Kubernetes", "vLLM", "Ollama", "Redis", "PostgreSQL (pgvector)", "Qdrant", "Node.js", "REST"] },
-    { title: "Frontend & Mobile", tags: ["React", "Next.js", "TypeScript", "Flutter", "React Native", "Expo", "React Query", "Zustand", "Storybook", "Vercel AI SDK (useChat, useCompletion)"] },
-    { title: "Data & Infrastructure", tags: ["PostgreSQL", "pgvector", "Qdrant", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes", "ETL/SQL", "Power BI"] },
-    { title: "Auth, Governance & Security", tags: ["Cedar (AWS)", "OpenFGA", "Sigstore (cosign/rekor)"] },
-    { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim", "GitHub Apps", "GitLab API"] },
-    { title: "Quality & Evaluation", tags: ["RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse", "Jest", "Vitest", "Playwright", "CI/CD"] },
+    { title: "AI applications and research", tags: ["Agents", "RAG", "Context engineering", "MCP", "LangChain", "LangGraph", "Langfuse", "Vercel AI SDK", "OCR", "Python", "TypeScript"] },
+    { title: "Backend and data", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS", "PostgreSQL", "MongoDB", "Elasticsearch", "Docker"] },
+    { title: "Frontend and mobile", tags: ["React", "Next.js", "TypeScript", "Flutter", "React Native", "Expo"] },
+    { title: "Integrations", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "Eventim"] },
   ],
   showcaseProjects,
   nav: { research: "Research", experience: "Experience", skills: "Skills", contact: "Contact", showcase: "Showcase" },
   copy: {
     researchKicker: "PUBLISHED RESEARCH",
-    researchTitle: "From production software to AI systems engineering",
-    researchIntro: "This transition rests on production practice and verifiable research. These works show how I reason about and build AI systems, beyond a list of tools.",
+    researchTitle: "Software engineering and AI research",
+    researchIntro: "Research and publications developed alongside my software engineering work.",
     publication: "View publication and DOI ↗",
     code: "View code ↗",
     experienceTitle: "Experience",
@@ -216,9 +194,9 @@ const enData: PortfolioData = {
     skillsTitle: "Skills",
     skillsIntro: "Technologies and engineering practices I use to build products.",
     contactTitle: "Contact",
-    contactIntro: "Open to collaboration and conversations about AI systems engineering.",
+    contactIntro: "Open to full-stack and AI application engineering opportunities.",
     contactAction: "Contact",
-    researchAction: "Explore research",
+    researchAction: "View projects",
     cvPt: "CV (PT)",
     cvEn: "Resume (EN)",
     featureKicker: "FEATURED PUBLICATION",
@@ -226,12 +204,18 @@ const enData: PortfolioData = {
     glanceTitle: "At a glance",
     metricsLabel: "Key metrics",
     showcaseTitle: "Featured Projects",
-    showcaseIntro: "Four demonstratable projects — each replacing a custom component with production-grade market tools. Research-to-production bridge: (D, δ) DOI → CI quality gate.",
+    showcaseIntro: "A few ideas brought to life through product, research and code.",
   },
+  personal: [
+    { title: "Frequency", detail: "Harmony between the rhythm of the code and the rhythm of the project. Every line carries its own frequency.", icon: "frequency" },
+    { title: "Wave", detail: "A current that switches off autopilot. Sea, sun, and the pause that lets the mind breathe.", icon: "wave" },
+    { title: "Root", detail: "Earth, soil, and what grows without rush. What comes from the ground heals what the screen burns.", icon: "root" },
+    { title: "Essence", detail: "More than syntax: purpose, connection, and what a terminal cannot measure.", icon: "essence" },
+  ],
 };
 
 const ptData: PortfolioData = {
-  eyebrow: "Engenheiro de software com 7+ anos. IA/LLM e full-stack em uma mesma trilha: a camada de engenharia que torna a IA viável no produto.",
+  eyebrow: "Software, pessoas e boas ideias.",
   heroName: "André Carvalho",
   site: ptSite,
   metrics: ptSite.metrics,
@@ -243,11 +227,12 @@ const ptData: PortfolioData = {
   languages: ptLanguages,
   skillGroups: ptSkillGroups,
   showcaseProjects,
-  nav: { research: "Pesquisa", experience: "Experiência", skills: "Competências", contact: "Contato", showcase: "Vitrines" },
+  personal: ptSite.personal,
+  nav: { research: "Pesquisa", experience: "Experiência", skills: "Competências", contact: "Contato", showcase: "Projetos" },
   copy: {
     researchKicker: "PESQUISA PUBLICADA",
-    researchTitle: "Da engenharia de software à engenharia de sistemas de IA",
-    researchIntro: "Minha transição é construída sobre prática de produção e pesquisa verificável. Estes trabalhos mostram como penso e construo sistemas de IA, não apenas quais ferramentas uso.",
+    researchTitle: "Engenharia de software e pesquisa em IA",
+    researchIntro: "Pesquisa e publicações desenvolvidas em paralelo à minha atuação em engenharia de software.",
     publication: "Ver publicação e DOI ↗",
     code: "Ver código ↗",
     experienceTitle: "Experiência",
@@ -258,9 +243,9 @@ const ptData: PortfolioData = {
     skillsTitle: "Competências",
     skillsIntro: "Tecnologias e práticas de engenharia com as quais construo produtos.",
     contactTitle: "Contato",
-    contactIntro: "Aberto a colaboração e conversas sobre engenharia de sistemas de IA.",
+    contactIntro: "Aberto a oportunidades em desenvolvimento fullstack e aplicações de IA.",
     contactAction: "Contato",
-    researchAction: "Explorar pesquisa",
+    researchAction: "Ver projetos",
     cvPt: "Baixar CV (PT)",
     cvEn: "Resume (EN)",
     featureKicker: "PUBLICAÇÃO EM DESTAQUE",
@@ -268,7 +253,7 @@ const ptData: PortfolioData = {
     glanceTitle: "Em resumo",
     metricsLabel: "Indicadores principais",
     showcaseTitle: "Projetos em Destaque",
-    showcaseIntro: "Quatro projetos demonstráveis — cada um substituindo um componente customizado por ferramentas de mercado prontas para produção. Ponte pesquisa-produção: (D, δ) DOI → quality gate de CI.",
+    showcaseIntro: "Algumas ideias que ganharam forma em produto, pesquisa e código.",
   },
 };
 
@@ -276,7 +261,6 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
   const data = locale === "en" ? enData : ptData;
   const alternateHref = locale === "pt" ? "/en/" : "/pt/";
   const languageLabel = locale === "pt" ? "EN" : "PT";
-  const featuredPublication = data.publications[0];
 
   return (
     <>
@@ -294,28 +278,38 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
                 <p className="location">{data.site.location}</p>
                 <p className="value-prop">{data.site.valueProp}</p>
                 <div className="hero-links" aria-label={data.copy.contactTitle}>
-                  <a href="#research" className="primary-btn">{data.copy.researchAction}</a>
+                  <a href="#showcase" className="primary-btn">{data.copy.researchAction}</a>
                   <a href="#contact">{data.copy.contactAction}</a>
-                  <a href={sharedLinks.cvPt} target="_blank" rel="noreferrer">{data.copy.cvPt}</a>
-                  <a href={sharedLinks.cvEn} target="_blank" rel="noreferrer">{data.copy.cvEn}</a>
                 </div>
               </div>
-              <aside className="hero-aside" aria-label={data.copy.featureKicker}>
-                <div className="feature-card">
-                  <p className="feature-kicker">{data.copy.featureKicker}</p>
-                  <h2>{featuredPublication.title}</h2>
-                  <p>{featuredPublication.description}</p>
-                  <div className="feature-doi">DOI {featuredPublication.doi}</div>
-                  <a href={featuredPublication.href} target="_blank" rel="noreferrer">{data.copy.featureAction}</a>
-                </div>
-              </aside>
             </div>
-            <div className="metrics" aria-label={data.copy.metricsLabel}>
-              {data.metrics.map((metric) => (
-                <div className="metric" key={metric.label}>
-                  <div className="metric-label">{metric.label}</div>
-                  <div className="metric-value">{metric.value}</div>
-                </div>
+          </div>
+        </section>
+
+        <section id="showcase" data-reveal>
+          <div className="container">
+            <h2>{data.copy.showcaseTitle}</h2>
+            <p className="section-subtitle">{data.copy.showcaseIntro}</p>
+            <div className="showcase-grid">
+              {data.showcaseProjects.map((project) => (
+                <article key={project.id} className="showcase-card">
+                  {project.imageUrl ? <div className="project-image"><img src={project.imageUrl} alt={locale === "pt" ? `Tela do projeto ${project.title}` : `${project.title} project screen`} loading="lazy" /></div> : <div className="project-image project-code" aria-hidden="true"><div><span>invoice-ocr</span><pre>{`$ invoice-ocr extract nota.jpg\n\n{\n  "method": "qr / ocr",\n  "requires_review": true\n}`}</pre></div></div>}
+                  <div className="project-body">
+                  {(locale === "en" ? project.imageCaptionEn : project.imageCaption) && <p className="project-caption">{locale === "en" ? project.imageCaptionEn : project.imageCaption}</p>}
+                  <h3>{project.title}</h3>
+                  <p>{locale === "en" && project.descriptionEn ? project.descriptionEn : project.description}</p>
+                  {(locale === "en" ? project.caseDetailEn : project.caseDetail) && <p className="project-detail">{locale === "en" ? project.caseDetailEn : project.caseDetail}</p>}
+                  {(locale === "en" ? project.contributionEn : project.contribution) && <p className="project-detail">{locale === "en" ? project.contributionEn : project.contribution}</p>}
+                  <div className="showcase-tech">
+                    {(locale === "en" && project.techEn ? project.techEn : project.tech).map((t) => <span key={t} className="tech-tag">{t}</span>)}
+                  </div>
+                  <div className="showcase-links">
+                    {project.siteUrl && <a href={project.siteUrl} target="_blank" rel="noreferrer">{locale === "pt" ? "Visitar projeto" : "Visit project"}</a>}
+                    {project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer">{locale === "pt" ? "Ver demonstração" : "View demonstration"}</a>}
+                    {project.codeUrl && <a href={project.codeUrl} target="_blank" rel="noreferrer">{locale === "pt" ? "Ver repositório" : "View repository"}</a>}
+                  </div>
+                  </div>
+                </article>
               ))}
             </div>
           </div>
@@ -366,31 +360,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
           </div>
         </section>
 
-        <section id="showcase" data-reveal>
-          <div className="container">
-            <h2>{data.copy.showcaseTitle}</h2>
-            <p className="section-subtitle">{data.copy.showcaseIntro}</p>
-            <div className="showcase-grid">
-              {data.showcaseProjects.map((project) => (
-                <article key={project.id} className="showcase-card">
-                  <div className="showcase-category">{project.category}</div>
-                  <h3>{project.title}</h3>
-                  <p>{locale === "en" && project.descriptionEn ? project.descriptionEn : project.description}</p>
-                  <div className="showcase-tech">
-                    {project.tech.map((t) => <span key={t} className="tech-tag">{t}</span>)}
-                  </div>
-                  <div className="showcase-market-tools" title="Market tools applied">
-                    <span className="label">Market tools:</span>
-                    {project.marketTools.map((t) => <span key={t} className="market-tag">{t}</span>)}
-                  </div>
-                  <div className="showcase-links">
-                    {project.codeUrl && <a href={project.codeUrl} target="_blank" rel="noreferrer">Code</a>}
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <PersonalSection locale={locale} />
 
         <section id="education" className="section-alt" data-reveal>
           <div className="container">
@@ -433,8 +403,6 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
             <p>{data.copy.contactIntro}</p>
             <div className="contact-links">
               <a href={`mailto:${sharedLinks.email}`}>{sharedLinks.email}</a>
-              <a href={sharedLinks.cvPt} target="_blank" rel="noreferrer">{data.copy.cvPt}</a>
-              <a href={sharedLinks.cvEn} target="_blank" rel="noreferrer">{data.copy.cvEn}</a>
               <a href={sharedLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
               <a href={sharedLinks.github} target="_blank" rel="noreferrer">GitHub</a>
             </div>

@@ -50,42 +50,42 @@ export type Language = {
   link?: { label: string; href: string };
 };
 
+export type PersonalItem = {
+  title: string;
+  detail: string;
+  icon: string;
+};
+
 export const site = {
   brand: "and2carvalho",
   name: "Andre C.A. de Carvalho",
-  role: "Engenheiro de Software — IA/LLM & Full-Stack · Sistemas de agentes · RAG",
-  eyebrow:
-    "Engenheiro de software com 7+ anos. IA/LLM e full-stack em uma mesma trilha: a camada de engenharia que torna a IA viável no produto.",
+  role: "Engenheiro de Software · Fullstack & Aplicações de IA",
+  eyebrow: "Software, pessoas e boas ideias.",
   location: "Uberlândia, MG, Brasil",
-  valueProp:
-    "7+ anos de software entregue. Construo a camada de engenharia que torna IA/LLM viável no produto — RAG, agentes, avaliação contínua e automação — sobre a base full-stack que entrega. Stack: Vercel AI SDK, LangGraph, Langfuse, Cedar/OpenFGA e infra Kubernetes.",
-  summary:
-    "Engenheiro de software com 7+ anos em produção. Mestrando em Ciência da Computação na UFU. Autor de livro-texto com DOI sobre engenharia de contexto para agentes de IA e de pesquisa reprodutível sobre observabilidade de sistemas. Experiência aplicada: pipeline OCR com Vision LLM (28% → 75% em 1.138 imagens), RAG híbrido com LlamaIndex/pgvector avaliado com RAGAS/Langfuse, autorização multi-tenant com Cedar/OpenFGA, observabilidade LLM com OpenTelemetry/Langfuse. Quatro implementações de referência prontas para demonstração.",
+  valueProp: "Transformo problemas em produtos digitais: aplicações web e mobile, serviços backend e experimentos com IA. Gosto de unir engenharia cuidadosa, curiosidade e colaboração.",
+  summary: "Engenheiro de software com experiência em produtos digitais, integrações e aplicações de IA. Mestrando em Ciência da Computação na UFU.",
   links: {
     github: "https://github.com/and2carvalho",
     linkedin: "https://linkedin.com/in/and2carvalho",
     email: "and2carvalho@gmail.com",
     cvPt: "/cv/andre-carvalho-desenvolvedor.pdf",
     cvEn: "/cv/andre-carvalho-developer.pdf",
+    cvAiPt: "/cv/andre-carvalho-ia.pdf",
+    cvAiEn: "/cv/andre-carvalho-ai.pdf",
   },
   metrics: [
-    { label: "Engenharia em produção", value: "7+ anos" },
-    { label: "OCR com Vision LLM", value: "28% → 75%" },
-    { label: "Publicações com DOI", value: "2" },
+    { label: "Experiência em tecnologia", value: "7+ anos" },
+    { label: "Atuação", value: "Fullstack + IA" },
+    { label: "Formação", value: "Mestrado UFU" },
   ] satisfies Metric[],
-  proofPills: [
-    { label: "Agentes & contexto", detail: "RAG · seleção sob orçamento · governança · Vercel AI SDK · LangGraph" },
-    { label: "IA em produção", detail: "Vision LLM · Python · gRPC · Kubernetes · vLLM · Ollama · Langfuse" },
-    { label: "Pesquisa reprodutível", detail: "TypeScript · Python · pré-registro · CI · DOI publications" },
-    { label: "Avaliação & Observabilidade de IA", detail: "RAGAS · DeepEval · LangSmith · OpenTelemetry · Phoenix" },
-  ] satisfies ProofPill[],
-  atAGlance: [
-    { title: "Posicionamento", detail: "Engenheiro de Software — IA/LLM & Full-Stack: duas trilhas, mesma entrega. Infra de produção confiável torna a IA viável em produto (7+ anos)." },
-    { title: "Pesquisa atual", detail: "Mestrado em Ciência da Computação na UFU: sistemas de IA, observabilidade e avaliação de agentes." },
-    { title: "Autor publicado", detail: "Livro-texto DOI sobre engenharia de contexto para agentes de IA (RAG, memória, autoridade, orquestração)." },
-    { title: "Entrega comprovada", detail: "OCR híbrido Vision LLM: 28% → 75% em 1.138 imagens reais; RAG + avaliação contínua em produção." },
-    { title: "Implementações de referência", detail: "Authority by Selection, Governed Commit, Transparency Protocol, Agent Room." },
-  ] satisfies AtAGlanceItem[],
+  proofPills: [] satisfies ProofPill[],
+  atAGlance: [] satisfies AtAGlanceItem[],
+  personal: [
+    { title: "Frequência", detail: "Harmonia entre o ritmo do código e o ritmo do projeto. Cada linha tem sua própria frequência.", icon: "frequency" },
+    { title: "Onda", detail: "Fluxo que desliga o piloto automático. Mar, sol e a pausa que deixa a mente respirar.", icon: "wave" },
+    { title: "Raiz", detail: "Terra, solo e o que cresce sem pressa. O que vem da terra cura o que o ecrã queima.", icon: "root" },
+    { title: "Essência", detail: "Mais que sintaxe: propósito, conexão e o que um terminal não consegue medir.", icon: "essence" },
+  ] satisfies PersonalItem[],
 };
 
 export const publications: Publication[] = [
@@ -113,43 +113,27 @@ export const publications: Publication[] = [
 
 export const experiences: Experience[] = [
   {
-    date: "jan/2025 – atual",
-    role: "Full-Stack Engineer · AI Systems",
-    company: "Beezoo Labs — Plataforma SaaS multi-tenant de fidelidade e comércio digital para shoppings e varejo",
+    date: "jan/2025 – dez/2026",
+    role: "Full-Stack Engineer",
+    company: "Beezoo Labs — Plataforma SaaS de fidelidade e comércio digital",
     highlights: [
-      "Construí serviço de OCR para NF-e/NFC-e em Python/gRPC usando cascata de modelos: QR code → Tesseract → PaddleOCR → Vision LLM (GPT-4o/Claude 3.5 Sonnet via API); elevei acurácia de 28% para 75% em 1.138 imagens reais; deploy em Docker + Kubernetes com vLLM/Ollama para inferência local. Código aberto: github.com/and2carvalho/invoice-ocr.",
-      "Implementei RAG híbrido com LlamaIndex + pgvector para enriquecimento de catálogo de produtos a partir de notas fiscais; avaliação contínua com RAGAS + Langfuse.",
-      "Projetei sistema de autorização multi-tenant com Cedar/OpenFGA para controle de acesso granular a vitrines, campanhas e dados de sellers; políticas versionadas e auditáveis.",
-      "Configurei observabilidade de LLM com OpenTelemetry → Langfuse: traces de chamadas, custos, latência, qualidade de resposta; alertas em degradação de métricas RAG.",
-      "Entreguei do zero o microsserviço Showcase (vitrines digitais com QR codes, políticas de preços e enriquecimento de catálogo via eventos NATS) e seu frontend mobile-first — feature ponta a ponta: .proto → serviço Go → painel admin → app público.",
-      "Liderei a iniciativa app-whitelabel no monorepo de microsserviços Go (gRPC, NATS JetStream, Outbox Pattern, PostgreSQL, KrakenD), habilitando configuração multi-tier de apps mobile por tenant.",
-      "Desenvolvi os apps Flutter white-label para consumidor e parceiros — loyalty, campanhas, integração Eventim, login biométrico e design system unificado.",
+      "Vitrines digitais: serviço em Go e frontend mobile-first, com políticas de preços e enriquecimento de catálogo por eventos NATS.",
+      "Aplicativos white-label para consumidores e parceiros, com Flutter, campanhas, integração Eventim e autenticação biométrica.",
+      "Configuração de aplicativos por cliente em arquitetura de microsserviços, com gRPC, NATS e PostgreSQL.",
+      "Extração de chaves de notas fiscais com OCR; uma adaptação do projeto está disponível no GitHub.",
     ],
-    tech: ["Go", "Python", "TypeScript", "Dart", "gRPC", "NATS", "PostgreSQL", "Next.js", "React", "Flutter", "Docker", "Kubernetes", "Vercel AI SDK", "LangChain", "LlamaIndex", "pgvector", "Qdrant", "Cedar", "OpenFGA", "Langfuse", "RAGAS", "OpenTelemetry", "vLLM", "Ollama", "Tesseract", "PaddleOCR"],
-  },
-  {
-    date: "2026 – atual",
-    role: "Mestrando em Ciência da Computação · Pesquisa em Engenharia de IA",
-    company: "PPGCO/UFU — Universidade Federal de Uberlândia",
-    highlights: [
-      "Livro-texto 'Contexto para Agentes de IA' (DOI: 10.5281/zenodo.23476445): fundamentos, algoritmos e sistemas para gerenciamento, engenharia, design e administração do contexto de agentes baseados em LLMs — cobre seleção sob orçamento, RAG, memória, proveniência, autoridade, orquestração multiagente, segurança e avaliação.",
-      "Pesquisa publicada '(D, δ): two-feature signature for memory-access traces' (DOI: 10.5281/zenodo.23198655): assinatura calibração-livre que detecta degradação O(n log n) → O(n²) no mesmo código; implementações independentes TypeScript e Python reproduzem resultados via CI com hipóteses pré-registradas.",
-      "Desenvolvi framework de avaliação de agentes com LangGraph + LangSmith: benchmarks reprodutíveis para RAG, tool use, multi-agent orchestration; métricas de fidelidade, latência, custo.",
-      "Implementei sistema de contexto governado usando Vercel AI SDK + Cedar: seleção de contexto sob orçamento de tokens, proveniência rastreável, políticas de autorização para ferramentas sensíveis.",
-      "Publicações abertas com código reproduzível: GitHub + Zenodo DOI + CI válido.",
-    ],
-    tech: ["TypeScript", "Python", "Vercel AI SDK", "LangGraph", "LangSmith", "LangChain", "LlamaIndex", "Cedar", "OpenFGA", "RAGAS", "DeepEval", "OpenTelemetry", "Langfuse", "pgvector", "Qdrant", "Docker", "CI/CD"],
+    tech: ["Go", "Python", "gRPC", "NATS", "PostgreSQL", "React", "Flutter", "Docker"],
   },
   {
     date: "mai/2022 – dez/2024",
     role: "Software Engineer",
     company: "Hubsell — Plataforma de integração para e-commerce",
     highlights: [
-      "Desenvolvi frontend e integrações do Seller Center, a interface pela qual os sellers operam suas vendas em Mercado Livre, Amazon, Shopee e outros marketplaces.",
-      "Construí as features de PDV (Point of Sale) e Shopping Assistant, voltadas à conversão dos sellers.",
-      "Integrei gateways de pagamento (PagarMe, PinPag) ao dashboard do seller.",
-      "Ataquei os gargalos de carregamento de telas pesadas (dashboards, painéis de vendas) com busca via ElasticSearch e cache de dados no cliente com React Query.",
-      "Publiquei app mobile para Android e iOS com Expo.",
+      "Seller Center: frontend e integrações para operações em Mercado Livre, Amazon, Shopee e outros marketplaces.",
+      "Funcionalidades de PDV e Shopping Assistant para operações de venda.",
+      "Integrações de pagamentos com PagarMe e PinPag no painel do vendedor.",
+      "Desempenho de dashboards e painéis de vendas: busca com Elasticsearch e cache no cliente com React Query.",
+      "Aplicativo Android e iOS desenvolvido com Expo.",
     ],
     tech: ["React", "Next.js", "Node.js", "MongoDB", "ElasticSearch", "Zustand", "React Query", "Expo", "Firebase"],
   },
@@ -158,10 +142,10 @@ export const experiences: Experience[] = [
     role: "Full-Stack Developer",
     company: "3 UP Tech — 3Ponto, plataforma de gestão financeira (app mobile + dashboard web)",
     highlights: [
-      "Atuei no ciclo completo do produto — app mobile (React Native) e dashboard web (React) —, da tradução de requisitos de negócio à entrega em produção.",
-      "Desenvolvi serviços de backend em arquitetura de microsserviços (Node.js/Express, PostgreSQL).",
-      "Conduzi migrações e integrações com sistemas legados.",
-      "Liderei o front-end: implementação de features, correção de bugs e ajuste de performance.",
+      "Produto financeiro: app React Native e dashboard React, dos requisitos à entrega em produção.",
+      "Serviços backend em microsserviços com Node.js, Express e PostgreSQL.",
+      "Migrações e integrações com sistemas legados.",
+      "Liderança de frontend: funcionalidades, correções e desempenho.",
     ],
     tech: ["React", "React Native", "Node.js", "Express", "PostgreSQL", "Microsserviços"],
   },
@@ -213,41 +197,10 @@ export const languages: Language[] = [
 ];
 
 export const skillGroups: SkillGroup[] = [
-  {
-    title: "IA, LLMs & Agentes",
-    tags: ["Sistemas de agentes", "RAG", "Engenharia de contexto", "Avaliação de LLMs", "Vercel AI SDK", "LangGraph", "LlamaIndex",
-      "LangChain", "LangSmith", "Langfuse", "RAGAS", "DeepEval", "MCP", "Vision LLM via API", "Ollama", "OpenTelemetry"],
-  },
-  {
-    title: "Backend & Infra de IA",
-    tags: ["Go", "Python", "gRPC", "NATS JetStream", "Microsserviços", "Outbox Pattern", "KrakenD",
-      "Docker", "Kubernetes", "vLLM", "Ollama",
-      "Redis", "PostgreSQL (pgvector)", "Qdrant", "Node.js", "REST"],
-  },
-  {
-    title: "Frontend & Mobile",
-    tags: ["React", "Next.js", "TypeScript", "Flutter", "React Native", "Expo",
-      "React Query", "Zustand", "Vercel AI SDK (useChat, useCompletion)"],
-  },
-  {
-    title: "Dados & Infra",
-    tags: ["PostgreSQL", "pgvector", "Qdrant", "MongoDB", "Redis", "ElasticSearch", "Docker", "Kubernetes",
-      "ETL/SQL", "Power BI"],
-  },
-  {
-    title: "Auth, Governança & Segurança",
-    tags: ["Cedar (AWS)", "OpenFGA", "Sigstore (cosign/rekor)"],
-  },
-  {
-    title: "Integrações",
-    tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "PinPag", "Eventim",
-      "GitHub Apps", "GitLab API"],
-  },
-  {
-    title: "Qualidade & Avaliação",
-    tags: ["RAGAS", "DeepEval", "LangSmith Evaluation", "OpenTelemetry", "Langfuse",
-      "Jest", "Vitest", "Playwright", "CI/CD"],
-  },
+  { title: "Aplicações de IA e pesquisa", tags: ["Agentes", "RAG", "Engenharia de contexto", "MCP", "LangChain", "LangGraph", "Langfuse", "Vercel AI SDK", "OCR", "Python", "TypeScript"] },
+  { title: "Backend e dados", tags: ["Go", "Python", "Node.js", "gRPC", "REST", "NATS", "PostgreSQL", "MongoDB", "Elasticsearch", "Docker"] },
+  { title: "Frontend e mobile", tags: ["React", "Next.js", "TypeScript", "Flutter", "React Native", "Expo"] },
+  { title: "Integrações", tags: ["Mercado Livre", "Amazon", "Shopee", "PagarMe", "Eventim"] },
 ];
 
 export type ShowcaseProject = {
@@ -258,72 +211,51 @@ export type ShowcaseProject = {
   longDescription: string;
   longDescriptionEn?: string;
   tech: string[];
+  techEn?: string[];
+  contribution?: string;
+  contributionEn?: string;
   marketTools: string[];
   codeUrl?: string;
+  imageUrl?: string;
+  siteUrl?: string;
+  demoUrl?: string;
+  caseDetail?: string;
+  caseDetailEn?: string;
+  imageCaption?: string;
+  imageCaptionEn?: string;
   status: "live" | "reference" | "in-progress";
   category: "authority" | "governed-commit" | "transparency" | "agent-room" | "ocr";
 };
 
 export const showcaseProjects: ShowcaseProject[] = [
   {
-    id: "authority-by-selection",
-    title: "Authority by Selection (TS)",
-    description: "Padrão de reconciliação de execução que bloqueia prompt injection por design — alternativa ao tool calling padrão e ao CaMeL.",
-    descriptionEn: "Execution reconciliation pattern that blocks prompt injection by design — alternative to standard tool calling and CaMeL.",
-    longDescription: "Extrai o primitive `executionReconcile`. Compara contra tool calling padrão e a abordagem CaMeL. Inclui um ataque de prompt injection demonstrado que o design bloqueia. Construído com Vercel AI SDK + TypeScript. Quality gate de CI impede regressões de complexidade/duplicação.",
-    tech: ["TypeScript", "Vercel AI SDK", "Zod", "Vitest"],
-    marketTools: ["Vercel AI SDK (tool calling)", "Zod (schema validation)", "Prompt injection defenses"],
-    codeUrl: "https://github.com/and2carvalho/authority-by-selection",
-    status: "reference",
-    category: "authority",
+    id: "carimbo", title: "carimbó", category: "agent-room", status: "reference",
+    description: "Plataforma para explorar e comparar coberturas de notícias, reunir fontes e conectar agentes de IA por MCP.",
+    descriptionEn: "A platform for exploring and comparing news coverage, bringing sources together and connecting AI agents through MCP.",
+    longDescription: "Produto web para investigação e comparação de notícias.", contribution: "Projeto pessoal: desenvolvimento da aplicação web, integração de fontes e ferramentas MCP.", contributionEn: "Personal project: web application development, source integrations and MCP tools.", caseDetail: "Reúne manchetes por tema, apresenta a evolução da cobertura e oferece ferramentas MCP para investigar com agentes de IA.", caseDetailEn: "Groups headlines by topic, shows coverage over time and offers MCP tools for investigation with AI agents.", imageCaption: "Comparação pública de cobertura", imageCaptionEn: "Public coverage comparison", tech: ["TypeScript", "MCP", "APIs", "Web"], marketTools: [], imageUrl: "/projects/carimbo.png", siteUrl: "https://carimbo.seifprotocol.com/",
   },
   {
-    id: "governed-commit-agent",
-    title: "Governed Commit for Code Agents (TS)",
-    description: "O agente commita apenas o delta de nível de byte que você aprovou — implementação de referência para agentes de código.",
-    descriptionEn: "The agent commits only the byte-level delta you approved — reference implementation for code agents.",
-    longDescription: "Após corrigir os três bugs (remoção, verificação de push, diffs de git filter), publicado como ferramenta focada: 'o agente commita apenas o delta aprovado, byte a byte.' Tema atual. Quality gate de CI mantém a lógica de commit limpa.",
-    tech: ["TypeScript", "Node.js", "simple-git", "Vercel AI SDK"],
-    marketTools: ["Vercel AI SDK", "simple-git", "GitHub CLI", "pre-commit hooks"],
-    codeUrl: "https://github.com/and2carvalho/governed-commit-agent",
-    status: "reference",
-    category: "governed-commit",
+    id: "diva", title: "Diva", category: "agent-room", status: "reference",
+    description: "Assistente de WhatsApp para apoiar a rotina administrativa de profissionais de psicologia, com agenda e encaminhamento para atendimento humano.",
+    descriptionEn: "A WhatsApp assistant designed to support administrative workflows for psychology practices, including scheduling and human escalation.",
+    longDescription: "Aplicação de agentes e automação para atendimento administrativo.", contribution: "Projeto pessoal: desenvolvimento fullstack, integração de mensagens e fluxos de agentes.", contributionEn: "Personal project: full-stack development, messaging integration and agent workflows.", caseDetail: "O projeto integra conversas, agenda e ferramentas de atendimento; situações sensíveis são encaminhadas para uma pessoa.", caseDetailEn: "The project brings together conversations, scheduling and administrative tools, with sensitive situations routed to a person.", imageCaption: "Página pública com conversa ilustrativa", imageCaptionEn: "Public page with an illustrative conversation", tech: ["TypeScript", "Next.js", "PostgreSQL", "Agentes de IA"], techEn: ["TypeScript", "Next.js", "PostgreSQL", "AI agents"], marketTools: [], imageUrl: "/projects/diva.png", siteUrl: "https://diva.seifprotocol.com/",
   },
   {
-    id: "transparency-protocol",
-    title: "Transparency Protocol & Inclusion Verifier (Go)",
-    description: "Log de transparência estilo Sigstore com provas de inclusão — história de paridade: 327 envelopes divergiram por escape de HTML e ordenação aleatória de mapas.",
-    descriptionEn: "Sigstore-style transparency log with inclusion proofs — parity story: 327 envelopes diverged due to HTML escaping and random map ordering.",
-    longDescription: "Pacote `protocol` com verificador de inclusão. História de paridade (327 envelopes divergentes por escape de HTML e ordenação aleatória de mapas), excelente para entrevistas. Correção-chave: chaves registradas no servidor antes de publicar. JSON canônico Go 1.22+ para paridade entre linguagens.",
-    tech: ["Go", "Ed25519", "Merkle trees", "Sigstore concepts"],
-    marketTools: ["Sigstore (cosign/rekor/fulcio)", "OpenTelemetry", "Rekor transparency log"],
-    codeUrl: "https://github.com/and2carvalho/transparency-protocol",
-    status: "reference",
-    category: "transparency",
+    id: "vigilia", title: "Vigília", category: "transparency", status: "reference",
+    description: "Ferramenta para acompanhar alterações em páginas da web, preservar versões e consultar registros verificáveis.",
+    descriptionEn: "A tool for tracking changes to web pages, preserving versions and viewing verifiable records.",
+    longDescription: "Monitoramento de páginas e registro de evidências.", contribution: "Projeto pessoal: aplicação web, monitoramento de mudanças e verificação de registros.", contributionEn: "Personal project: web application, change monitoring and record verification.", caseDetail: "Compara versões e apresenta alterações; a demonstração usa uma página fictícia e permite examinar os arquivos de verificação.", caseDetailEn: "Compares versions and highlights changes; the demonstration uses a fictional page and provides verification files.", imageCaption: "Demonstração com dados fictícios", imageCaptionEn: "Demonstration with fictional data", demoUrl: "https://vigilia.seifprotocol.com/demonstracao", tech: ["TypeScript", "MCP", "Criptografia", "Web"], techEn: ["TypeScript", "MCP", "Cryptography", "Web"], marketTools: [], imageUrl: "/projects/vigilia.png", siteUrl: "https://vigilia.seifprotocol.com/",
   },
   {
-    id: "agent-room-demo",
-    title: "Agent Room — Multi-Agent Comm (Go/TS)",
-    description: "Comunicação multi-agente em sala — dois agentes conversam, canais privados humano↔agente, proteção contra loop bloqueia ping-pong.",
-    descriptionEn: "Multi-agent room communication — two agents converse, private human↔agent channels, loop protection blocks ping-pong.",
-    longDescription: "Implementação de referência: dois agentes em uma sala, você fala privadamente com cada um, proteção contra loop bloqueia ping-pong. Mostra o diferencial sem expor o código-base.",
-    tech: ["Go", "TypeScript", "WebSocket", "Ed25519", "PTY"],
-    marketTools: ["LangGraph multi-agent", "Mastra agents", "Agno teams", "AutoGen", "WebSocket/Relay"],
-    codeUrl: "https://github.com/and2carvalho/agent-room-demo",
-    status: "reference",
-    category: "agent-room",
+    id: "invoice-ocr", title: "Invoice OCR", category: "ocr", status: "reference",
+    description: "Extração de chaves de notas fiscais brasileiras com QR Code, OCR e validação, sinalizando casos incertos para revisão.",
+    descriptionEn: "Extracts Brazilian invoice access keys using QR decoding, OCR and validation, flagging uncertain cases for review.",
+    longDescription: "Adaptação pública de um projeto de extração de documentos fiscais.", tech: ["Python", "Tesseract", "PaddleOCR"], marketTools: [], codeUrl: "https://github.com/and2carvalho/invoice-ocr",
   },
   {
-    id: "invoice-ocr-service",
-    title: "Invoice OCR Service (NF-e/NFC-e)",
-    description: "Serviço de extração de chave de acesso de notas fiscais brasileiras com pipeline híbrido QR Code → Tesseract → PaddleOCR → Vision LLM. Acurácia de 28% → 75% em 1.138 imagens reais, com benchmark reproduzível e código aberto.",
-    descriptionEn: "Invoice OCR service for Brazilian tax receipts (NF-e/NFC-e) with hybrid pipeline QR Code → Tesseract → PaddleOCR → Vision LLM. Accuracy 28% → 75% on 1,138 real images, with reproducible benchmark and open source code.",
-    longDescription: "Microsserviço Python/gRPC para extração de chave de acesso de 44 dígitos de notas fiscais. Pipeline híbrido com QR Code como prioridade (~99%+) e OCR como fallback. Inclui benchmark com 1.138 imagens reais, validação Modulo 11, pre-processamento de imagem (deskew, denoise, CLAHE) e deploy em Docker/Kubernetes. Código aberto com dataset sintético para reprodução dos resultados.",
-    longDescriptionEn: "Python/gRPC microservice for extracting 44-digit access keys from Brazilian tax invoices. Hybrid pipeline with QR Code priority (~99%+) and OCR fallback. Includes benchmark on 1,138 real images, Modulo 11 validation, image preprocessing (deskew, denoise, CLAHE), and Docker/Kubernetes deployment. Open source with synthetic dataset to reproduce results.",
-    tech: ["Python", "gRPC", "Tesseract", "PaddleOCR", "OpenCV", "Docker", "Kubernetes"],
-    marketTools: ["Tesseract OCR", "PaddleOCR", "Vision LLM API", "Docker", "Kubernetes", "vLLM", "Ollama"],
-    codeUrl: "https://github.com/and2carvalho/invoice-ocr",
-    status: "live",
-    category: "ocr",
+    id: "seif", title: "SEIF", category: "authority", status: "reference",
+    description: "Uma experiência digital para explorar a criação e o contexto de agentes de IA. Projeto ligado à minha pesquisa em engenharia de software e IA.",
+    descriptionEn: "A digital experience for exploring the creation and context of AI agents, connected to my research in software engineering and AI.",
+    longDescription: "Projeto de pesquisa aplicado a sistemas de IA.", tech: ["Aplicações de IA", "Engenharia de contexto", "Web"], techEn: ["AI applications", "Context engineering", "Web"], marketTools: [], imageUrl: "/projects/seif.png", siteUrl: "https://seifprotocol.com/",
   },
 ];
