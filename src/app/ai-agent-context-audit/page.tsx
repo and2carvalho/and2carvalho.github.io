@@ -18,8 +18,8 @@ export default function ContextAuditPage() {
         <p style={{ marginTop: 72, color: "#286a53", fontSize: 13, fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase" }}>AI systems · focused pilot</p>
         <h1 style={{ maxWidth: 760, fontSize: "clamp(42px, 8vw, 76px)", lineHeight: 1.02, letterSpacing: "-.045em", margin: "18px 0 24px" }}>Know what your AI agent can see before it acts.</h1>
         <p style={{ maxWidth: 690, color: "#53645a", fontSize: 20, lineHeight: 1.65 }}>A practical review of one agent workflow: the context it receives, the authority it gets, and the evidence you can use to understand its decisions.</p>
-        <a href={`mailto:${email}?subject=${subject}`} style={{ display: "inline-block", marginTop: 20, padding: "16px 24px", borderRadius: 8, background: "#1f624b", color: "white", fontSize: 16, fontWeight: 700, textDecoration: "none" }}>Discuss the pilot · R$ 2,500</a>
-        <p style={{ color: "#68776f", fontSize: 14 }}>Fixed pilot price · one workflow · delivery in five business days after kickoff</p>
+        <a href={`mailto:${email}?subject=${subject}`} style={{ display: "inline-block", marginTop: 20, padding: "16px 24px", borderRadius: 8, background: "#1f624b", color: "white", fontSize: 16, fontWeight: 700, textDecoration: "none" }}>Start with the diagnosis · R$ 750</a>
+        <p style={{ color: "#68776f", fontSize: 14 }}>Fixed price · one agent or workflow · up to three failures · delivery in three business days</p>
 
         <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 14, marginTop: 64 }}>
           {[
@@ -41,6 +41,11 @@ export default function ContextAuditPage() {
             <li>Written findings with supporting observations and practical fixes</li>
             <li>One 30-minute readout to walk through the report</li>
           </ul>
+          <article style={{ marginTop: 30, padding: 26, border: "1px solid #b8cbbd", borderRadius: 10, background: "#fff" }}>
+            <p style={{ margin: "0 0 8px", color: "#286a53", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase" }}>Optional next step</p>
+            <h3 style={{ margin: "0 0 12px", fontSize: 20 }}>Reliability Sprint · R$ 1,900 total</h3>
+            <p style={{ color: "#53645a", lineHeight: 1.6, marginBottom: 0 }}>Includes the diagnosis, agreed fixes for up to three failures, regression tests and a delivery report within seven business days. When booked within 14 days, the R$ 750 diagnosis fee is credited; R$ 1,150 remains due after the diagnosis.</p>
+          </article>
           <article style={{ marginTop: 30, padding: 26, border: "1px solid #b8cbbd", borderRadius: 10, background: "#fff" }}>
             <p style={{ margin: "0 0 8px", color: "#286a53", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase" }}>Fictional sample · format preview only</p>
             <h3 style={{ margin: "0 0 18px", fontSize: 20 }}>Finding A-01 · Broad order lookup from an untrusted ticket</h3>

@@ -18,8 +18,8 @@ export default function DiagnosticoContextoPage() {
         <p style={{ marginTop: 72, color: "#286a53", fontSize: 13, fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase" }}>Sistemas de IA · piloto focado</p>
         <h1 style={{ maxWidth: 760, fontSize: "clamp(42px, 8vw, 76px)", lineHeight: 1.02, letterSpacing: "-.045em", margin: "18px 0 24px" }}>Saiba o que seu agente de IA pode ver antes de agir.</h1>
         <p style={{ maxWidth: 690, color: "#53645a", fontSize: 20, lineHeight: 1.65 }}>Uma revisão prática de um fluxo de agente: o contexto que recebe, as permissões que tem e as evidências disponíveis para entender suas decisões.</p>
-        <a href={`mailto:${email}?subject=${subject}`} style={{ display: "inline-block", marginTop: 20, padding: "16px 24px", borderRadius: 8, background: "#1f624b", color: "white", fontSize: 16, fontWeight: 700, textDecoration: "none" }}>Conversar sobre o piloto · R$ 2.500</a>
-        <p style={{ color: "#68776f", fontSize: 14 }}>Preço fixo do piloto · um fluxo · entrega em cinco dias úteis após o início</p>
+        <a href={`mailto:${email}?subject=${subject}`} style={{ display: "inline-block", marginTop: 20, padding: "16px 24px", borderRadius: 8, background: "#1f624b", color: "white", fontSize: 16, fontWeight: 700, textDecoration: "none" }}>Começar pelo diagnóstico · R$ 750</a>
+        <p style={{ color: "#68776f", fontSize: 14 }}>Preço fixo · um agente ou fluxo · até três falhas · entrega em três dias úteis</p>
 
         <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 14, marginTop: 64 }}>
           {[
@@ -41,6 +41,11 @@ export default function DiagnosticoContextoPage() {
             <li>Relatório escrito com observações de suporte e correções práticas</li>
             <li>Uma conversa de 30 minutos para apresentar os resultados</li>
           </ul>
+          <article style={{ marginTop: 30, padding: 26, border: "1px solid #b8cbbd", borderRadius: 10, background: "#fff" }}>
+            <p style={{ margin: "0 0 8px", color: "#286a53", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase" }}>Próximo passo opcional</p>
+            <h3 style={{ margin: "0 0 12px", fontSize: 20 }}>Sprint de confiabilidade · R$ 1.900 no total</h3>
+            <p style={{ color: "#53645a", lineHeight: 1.6, marginBottom: 0 }}>Inclui o diagnóstico, correções combinadas para até três falhas, testes de regressão e relatório de entrega em até sete dias úteis. Se contratado em até 14 dias, os R$ 750 do diagnóstico são abatidos; após o diagnóstico, restam R$ 1.150.</p>
+          </article>
           <article style={{ marginTop: 30, padding: 26, border: "1px solid #b8cbbd", borderRadius: 10, background: "#fff" }}>
             <p style={{ margin: "0 0 8px", color: "#286a53", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase" }}>Amostra fictícia · apenas prévia do formato</p>
             <h3 style={{ margin: "0 0 18px", fontSize: 20 }}>Achado A-01 · Busca ampla de pedidos a partir de um chamado externo</h3>
