@@ -41,6 +41,13 @@ export default function DiagnosticoContextoPage() {
             <li>Relatório escrito com observações de suporte e correções práticas</li>
             <li>Uma conversa de 30 minutos para apresentar os resultados</li>
           </ul>
+          <article style={{ marginTop: 30, padding: 26, border: "1px solid #b8cbbd", borderRadius: 10, background: "#fff" }}>
+            <p style={{ margin: "0 0 8px", color: "#286a53", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase" }}>Amostra fictícia · apenas prévia do formato</p>
+            <h3 style={{ margin: "0 0 18px", fontSize: 20 }}>Achado A-01 · Busca ampla de pedidos a partir de um chamado externo</h3>
+            <p style={{ color: "#53645a", lineHeight: 1.6 }}><strong>Severidade: Alta.</strong> Neste cenário fictício de agente de suporte, um chamado controlado pelo cliente chega a uma ferramenta de consulta que aceita escopo de cliente ausente. O teste de exemplo retorna registros fora da conta responsável pelo chamado.</p>
+            <p style={{ color: "#53645a", lineHeight: 1.6 }}><strong>Formato da evidência:</strong> Caso T-03 · origem da entrada: chamado do cliente · ferramenta: <code>orders.search</code> · escopo observado: ausente · esperado: consulta restrita ao cliente autenticado.</p>
+            <p style={{ color: "#53645a", lineHeight: 1.6, marginBottom: 0 }}><strong>Correção sugerida:</strong> vincular a identidade do cliente no servidor, rejeitar escopo ausente e adicionar um caso de regressão para consultas entre contas. O exemplo foi inventado para mostrar o formato do relatório; nenhum sistema de cliente foi testado.</p>
+          </article>
           <p style={{ color: "#68776f", lineHeight: 1.65 }}>Esta é uma revisão de engenharia, não uma certificação, parecer jurídico ou garantia de segurança. O acesso fica limitado ao material que você decidir compartilhar; o piloto não precisa de segredos nem de dados pessoais de produção.</p>
         </section>
 

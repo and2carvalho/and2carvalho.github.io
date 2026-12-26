@@ -41,6 +41,13 @@ export default function ContextAuditPage() {
             <li>Written findings with supporting observations and practical fixes</li>
             <li>One 30-minute readout to walk through the report</li>
           </ul>
+          <article style={{ marginTop: 30, padding: 26, border: "1px solid #b8cbbd", borderRadius: 10, background: "#fff" }}>
+            <p style={{ margin: "0 0 8px", color: "#286a53", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase" }}>Fictional sample · format preview only</p>
+            <h3 style={{ margin: "0 0 18px", fontSize: 20 }}>Finding A-01 · Broad order lookup from an untrusted ticket</h3>
+            <p style={{ color: "#53645a", lineHeight: 1.6 }}><strong>Severity: High.</strong> In this fictional support-agent scenario, a customer-controlled ticket can reach a lookup tool that accepts a missing customer scope. The example test then returns records outside the ticket owner’s account.</p>
+            <p style={{ color: "#53645a", lineHeight: 1.6 }}><strong>Evidence format:</strong> Case T-03 · input source: customer ticket · tool: <code>orders.search</code> · observed scope: absent · expected: lookup restricted to the authenticated customer.</p>
+            <p style={{ color: "#53645a", lineHeight: 1.6, marginBottom: 0 }}><strong>Suggested fix:</strong> bind customer identity server-side, reject missing scope, and add a regression case for cross-account lookup. This example is invented to show the report layout; no client system was tested.</p>
+          </article>
           <p style={{ color: "#68776f", lineHeight: 1.65 }}>This is an engineering review, not a certification, legal opinion or guarantee that a system is secure. Access is limited to materials you choose to share; secrets and production personal data are not needed for the pilot.</p>
         </section>
 
