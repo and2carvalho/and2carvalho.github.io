@@ -401,6 +401,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
           <div className="container">
             <h2>{data.copy.contactTitle}</h2>
             <p>{data.copy.contactIntro}</p>
+            <p><a href={locale === "pt" ? "/diagnostico-contexto-agente/" : "/ai-agent-context-audit/"}>{locale === "pt" ? "Diagnóstico de contexto para agentes de IA · piloto a R$ 2.500" : "AI agent context audit · pilot at R$ 2,500"}</a></p>
             <div className="contact-links">
               <a href={`mailto:${sharedLinks.email}`}>{sharedLinks.email}</a>
               <a href={sharedLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
